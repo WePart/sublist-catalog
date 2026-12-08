@@ -1,0 +1,5659 @@
+{
+ "version": "2026-12-08",
+ "services": [
+  {
+   "id": "iqiyi",
+   "name": "爱奇艺",
+   "category": "video",
+   "brandColor": "#00BE06",
+   "symbol": "play.tv.fill",
+   "plans": [
+    {
+     "tier": "黄金VIP",
+     "cycle": "autoMonthly",
+     "price": 25.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id393765873"
+    },
+    {
+     "tier": "白金VIP",
+     "cycle": "autoMonthly",
+     "price": 35.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id393765873"
+    },
+    {
+     "tier": "星钻VIP",
+     "cycle": "autoMonthly",
+     "price": 45.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id393765873"
+    },
+    {
+     "tier": "黄金VIP",
+     "cycle": "quarterly",
+     "price": 68.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id393765873",
+     "note": "连续包季"
+    },
+    {
+     "tier": "白金VIP",
+     "cycle": "quarterly",
+     "price": 98.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id393765873",
+     "note": "连续包季"
+    },
+    {
+     "tier": "星钻VIP",
+     "cycle": "quarterly",
+     "price": 118.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id393765873",
+     "note": "连续包季"
+    },
+    {
+     "tier": "黄金VIP",
+     "cycle": "yearly",
+     "price": 238.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id393765873",
+     "note": "连续包年"
+    },
+    {
+     "tier": "白金VIP",
+     "cycle": "yearly",
+     "price": 348.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id393765873",
+     "note": "连续包年"
+    },
+    {
+     "tier": "星钻VIP",
+     "cycle": "yearly",
+     "price": 428.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id393765873",
+     "note": "连续包年"
+    }
+   ],
+   "aliases": [
+    "aiqiyi",
+    "爱奇艺"
+   ],
+   "logo": "logo_iqiyi",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app"
+    ],
+    "steps": "爱奇艺App›会员›我的资产›我的会员资产›自动续费›管理自动续费›取消（支付宝/微信/抖音付款适用）。苹果付款去 iPhone 设置›Apple账户›订阅取消。",
+    "url": "https://help.iqiyi.com/m/iqiyi-app-help/questionInfo/1562.html",
+    "source": "https://help.iqiyi.com/m/iqiyi-app-help/questionInfo/1562.html",
+    "verified": true
+   }
+  },
+  {
+   "id": "tencentvideo",
+   "name": "腾讯视频",
+   "category": "video",
+   "brandColor": "#FF6A00",
+   "symbol": "play.rectangle.fill",
+   "plans": [
+    {
+     "tier": "VIP",
+     "cycle": "autoMonthly",
+     "price": 25.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id458318329"
+    },
+    {
+     "tier": "SVIP 超级影视",
+     "cycle": "autoMonthly",
+     "price": 35.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id458318329"
+    },
+    {
+     "tier": "VIP",
+     "cycle": "quarterly",
+     "price": 68.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id458318329",
+     "note": "连续包季"
+    },
+    {
+     "tier": "SVIP 超级影视",
+     "cycle": "quarterly",
+     "price": 98.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id458318329",
+     "note": "连续包季"
+    },
+    {
+     "tier": "VIP",
+     "cycle": "yearly",
+     "price": 238.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id458318329",
+     "note": "连续包年；电商大促常见首年158"
+    },
+    {
+     "tier": "SVIP 超级影视",
+     "cycle": "yearly",
+     "price": 348.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id458318329",
+     "note": "连续包年"
+    }
+   ],
+   "aliases": [
+    "腾讯",
+    "tengxun",
+    "tencent"
+   ],
+   "logo": "logo_tencentvideo",
+   "cancel": {
+    "via": [
+     "appstore",
+     "wechat",
+     "app",
+     "web"
+    ],
+    "steps": "腾讯视频App›个人中心›VIP会员›全部会员与续费管理›续费管理开通记录›选中›关闭；或电脑登录 pay.qq.com›我的服务。苹果付款去 iPhone 设置›Apple账户›订阅取消。",
+    "url": "https://pay.qq.com/h5/myservice.shtml",
+    "source": "https://kf.qq.com/touch/sappfaq/180315RfuEbu180315qm6VrE.html",
+    "verified": true
+   }
+  },
+  {
+   "id": "youku",
+   "name": "优酷",
+   "category": "video",
+   "brandColor": "#00A2FF",
+   "symbol": "play.circle.fill",
+   "plans": [
+    {
+     "tier": "VIP",
+     "cycle": "autoMonthly",
+     "price": 25.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id336141475"
+    },
+    {
+     "tier": "SVIP",
+     "cycle": "autoMonthly",
+     "price": 35.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id336141475"
+    },
+    {
+     "tier": "VIP",
+     "cycle": "quarterly",
+     "price": 68.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id336141475",
+     "note": "连续包季（App内购买列表）"
+    },
+    {
+     "tier": "VIP",
+     "cycle": "yearly",
+     "price": 238.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id336141475",
+     "note": "连续包年（描述中称黄金会员）"
+    }
+   ],
+   "aliases": [
+    "youku",
+    "优酷"
+   ],
+   "logo": "logo_youku",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app",
+     "web"
+    ],
+    "steps": "优酷App›我的›会员中心›自动续费管理›解约；网页 vip.youku.com›我的会员›我的账户›关闭服务。苹果付款去 iPhone 设置›Apple账户›订阅取消；支付宝/微信付款也可在其自动扣款/自动续费里关闭。",
+    "url": "https://vip.youku.com",
+    "source": "https://pay.youku.com/auto_renew_agreement.html",
+    "verified": true
+   }
+  },
+  {
+   "id": "mgtv",
+   "name": "芒果TV",
+   "category": "video",
+   "brandColor": "#FF5F00",
+   "symbol": "play.tv",
+   "plans": [
+    {
+     "tier": "VIP",
+     "cycle": "autoMonthly",
+     "price": 22.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id629774477"
+    },
+    {
+     "tier": "VIP",
+     "cycle": "quarterly",
+     "price": 63.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id629774477",
+     "note": "连续包季"
+    },
+    {
+     "tier": "VIP",
+     "cycle": "yearly",
+     "price": 218.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id629774477",
+     "note": "连续包年"
+    }
+   ],
+   "aliases": [
+    "芒果",
+    "mango",
+    "mangguo"
+   ],
+   "logo": "logo_mgtv",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app"
+    ],
+    "steps": "芒果TV App›我的›我的服务›帮助与客服›会员相关问题›关闭会员。苹果付款去 iPhone 设置›Apple账户›订阅取消；支付宝/微信付款也可在其自动扣款/自动续费里关闭。",
+    "source": "https://club.mgtv.com/act/vip_static/protocol/zh-CHS/auto-renew.html",
+    "verified": true
+   }
+  },
+  {
+   "id": "bilibili",
+   "name": "哔哩哔哩大会员",
+   "category": "video",
+   "brandColor": "#FB7299",
+   "symbol": "play.square.fill",
+   "plans": [
+    {
+     "tier": "大会员",
+     "cycle": "yearly",
+     "price": 233.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.ithome.com/0/956/266.htm",
+     "note": "年卡原价（第三方IT之家2026-05报道）；大促常见约118"
+    },
+    {
+     "tier": "大会员",
+     "cycle": "autoMonthly",
+     "price": 15.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id736536022"
+    },
+    {
+     "tier": "大会员",
+     "cycle": "quarterly",
+     "price": 45.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id736536022",
+     "note": "连续包季"
+    }
+   ],
+   "aliases": [
+    "b站",
+    "哔哩哔哩",
+    "大会员",
+    "bzhan"
+   ],
+   "logo": "logo_bilibili",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app",
+     "web"
+    ],
+    "steps": "B站App›我的›我的大会员›右上角›签约续费管理›取消；网页 大会员页›头像信息条右侧›签约续费管理。苹果付款去 iPhone 设置›Apple账户›订阅取消；支付宝/微信付款也可在其自动扣款/自动续费里关闭。",
+    "source": "https://www.bilibili.com/blackboard/big-protocol.html",
+    "verified": true
+   }
+  },
+  {
+   "id": "neteasemusic",
+   "name": "网易云音乐",
+   "category": "music",
+   "brandColor": "#E60026",
+   "symbol": "music.note",
+   "plans": [
+    {
+     "tier": "黑胶VIP",
+     "cycle": "autoMonthly",
+     "price": 15.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id590338362"
+    },
+    {
+     "tier": "黑胶SVIP",
+     "cycle": "autoMonthly",
+     "price": 28.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id590338362"
+    }
+   ],
+   "aliases": [
+    "网易云",
+    "wangyiyun",
+    "netease"
+   ],
+   "logo": "logo_neteasemusic",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app",
+     "web"
+    ],
+    "steps": "安卓/鸿蒙：网易云音乐›左侧边栏›我的客服›管理自动续费；网页：头像›VIP会员›管理自动续费。苹果付款去 iPhone 设置›Apple账户›订阅取消；支付宝/微信付款也可在其自动扣款/自动续费里关闭。",
+    "source": "https://y.music.163.com/m/at/vipAutopay",
+    "verified": true
+   }
+  },
+  {
+   "id": "qqmusic",
+   "name": "QQ音乐",
+   "category": "music",
+   "brandColor": "#31C27C",
+   "symbol": "music.note.list",
+   "plans": [
+    {
+     "tier": "绿钻豪华版",
+     "cycle": "monthly",
+     "price": 25.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.ithome.com/0/949/260.htm",
+     "note": "月卡刊例价，2026-05由20调至25（第三方IT之家报道官方通知）"
+    },
+    {
+     "tier": "绿钻豪华版",
+     "cycle": "autoMonthly",
+     "price": 15.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id414603431"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "autoMonthly",
+     "price": 30.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id414603431",
+     "note": "App Store另有19/20元连续包月SKU，以App内为准"
+    },
+    {
+     "tier": "绿钻豪华版",
+     "cycle": "quarterly",
+     "price": 45.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id414603431",
+     "note": "连续包季"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "quarterly",
+     "price": 68.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id414603431",
+     "note": "连续包季"
+    },
+    {
+     "tier": "绿钻豪华版",
+     "cycle": "yearly",
+     "price": 158.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id414603431",
+     "note": "连续包年；App Store描述另列多档续费价"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "yearly",
+     "price": 348.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id414603431",
+     "note": "连续包年；描述另有248档"
+    }
+   ],
+   "aliases": [
+    "qq音乐",
+    "绿钻"
+   ],
+   "logo": "logo_qqmusic",
+   "cancel": {
+    "via": [
+     "appstore",
+     "wechat",
+     "web"
+    ],
+    "steps": "电脑/手机浏览器登录 pay.qq.com›我的服务›找到绿钻›关闭自动续费；微信付款也可在微信 自动续费 里关闭。苹果付款去 iPhone 设置›Apple账户›订阅取消。",
+    "url": "https://pay.qq.com/h5/myservice.shtml",
+    "source": "https://kf.qq.com/touch/faq/181121YnquaU181121UnQbaM.html",
+    "verified": false
+   }
+  },
+  {
+   "id": "kugou",
+   "name": "酷狗音乐",
+   "category": "music",
+   "brandColor": "#2CA2F9",
+   "symbol": "music.quarternote.3",
+   "plans": [
+    {
+     "tier": "豪华VIP",
+     "cycle": "autoMonthly",
+     "price": 15.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id472208016"
+    },
+    {
+     "tier": "超级VIP",
+     "cycle": "autoMonthly",
+     "price": 30.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id472208016",
+     "note": "描述为30元/月；App内购买列表有20元SKU"
+    },
+    {
+     "tier": "豪华VIP",
+     "cycle": "monthly",
+     "price": 18.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id472208016",
+     "note": "1个月豪华VIP"
+    },
+    {
+     "tier": "超级VIP",
+     "cycle": "monthly",
+     "price": 40.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id472208016"
+    },
+    {
+     "tier": "豪华VIP",
+     "cycle": "quarterly",
+     "price": 45.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id472208016",
+     "note": "连续包季"
+    },
+    {
+     "tier": "超级VIP",
+     "cycle": "quarterly",
+     "price": 88.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id472208016",
+     "note": "3个月卡"
+    },
+    {
+     "tier": "豪华VIP",
+     "cycle": "yearly",
+     "price": 158.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id472208016",
+     "note": "连续包年"
+    },
+    {
+     "tier": "豪华VIP",
+     "cycle": "yearly",
+     "price": 188.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id472208016",
+     "note": "12个月年卡（非自动续费）"
+    },
+    {
+     "tier": "超级VIP",
+     "cycle": "yearly",
+     "price": 348.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id472208016",
+     "note": "12个月卡"
+    }
+   ],
+   "aliases": [
+    "酷狗"
+   ],
+   "logo": "logo_kugou",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app"
+    ],
+    "steps": "酷狗App›会员中心›音乐包/豪华VIP›关闭续费。苹果付款去 iPhone 设置›Apple账户›订阅取消；支付宝/微信付款也可在其自动扣款/自动续费里关闭。至少提前24小时操作。",
+    "source": "https://m.kugou.com/vip/v2/musicdesc.html",
+    "verified": true
+   }
+  },
+  {
+   "id": "ximalaya",
+   "name": "喜马拉雅",
+   "category": "reading",
+   "brandColor": "#F86442",
+   "symbol": "headphones",
+   "plans": [
+    {
+     "tier": "VIP",
+     "cycle": "autoMonthly",
+     "price": 20.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id876336838"
+    },
+    {
+     "tier": "VIP",
+     "cycle": "monthly",
+     "price": 25.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id876336838",
+     "note": "1个月VIP"
+    },
+    {
+     "tier": "VIP",
+     "cycle": "quarterly",
+     "price": 58.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id876336838",
+     "note": "连续包季"
+    },
+    {
+     "tier": "VIP",
+     "cycle": "yearly",
+     "price": 198.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id876336838",
+     "note": "连续包年"
+    }
+   ],
+   "aliases": [
+    "喜马拉雅"
+   ],
+   "logo": "logo_ximalaya",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app"
+    ],
+    "steps": "喜马拉雅App›账号›VIP会员›管理自动续费›页面底部“取消自动续费”（支付宝/微信付款适用）。苹果付款去 iPhone 设置›Apple账户›订阅取消。",
+    "source": "https://m.ximalaya.com/vip/autorenew/protocol/1521082413347",
+    "verified": true
+   }
+  },
+  {
+   "id": "weread",
+   "name": "微信读书",
+   "category": "reading",
+   "brandColor": "#1B88EE",
+   "symbol": "book.fill",
+   "plans": [
+    {
+     "tier": "付费会员卡",
+     "cycle": "autoMonthly",
+     "price": 19.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id952059546"
+    },
+    {
+     "tier": "付费会员卡",
+     "cycle": "monthly",
+     "price": 30.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id952059546",
+     "note": "月卡"
+    },
+    {
+     "tier": "付费会员卡",
+     "cycle": "quarterly",
+     "price": 60.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id952059546",
+     "note": "季卡"
+    },
+    {
+     "tier": "付费会员卡",
+     "cycle": "yearly",
+     "price": 228.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id952059546",
+     "note": "年卡；App内购买列表另有“付费会员年卡¥168”，可能为优惠SKU"
+    }
+   ],
+   "aliases": [
+    "微信读书"
+   ],
+   "logo": "logo_weread",
+   "cancel": {
+    "via": [
+     "appstore",
+     "wechat",
+     "app"
+    ],
+    "steps": "安卓：微信读书›我›无限卡›管理自动续费›关闭自动续费；微信付款也可在微信 自动续费 里关闭。苹果付款去 iPhone 设置›Apple账户›订阅取消。须在原购买渠道取消。",
+    "url": "https://weread.qq.com/wrpage/app/help/detail/qInfiniteCardcancel",
+    "source": "https://weread.qq.com/wrpage/app/help/detail/qInfiniteCardcancel",
+    "verified": true
+   }
+  },
+  {
+   "id": "qishuimusic",
+   "name": "汽水音乐",
+   "category": "music",
+   "brandColor": "#1F1F1F",
+   "symbol": "waveform",
+   "plans": [
+    {
+     "tier": "VIP",
+     "cycle": "autoMonthly",
+     "price": 8.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1605585211"
+    },
+    {
+     "tier": "SVIP",
+     "cycle": "autoMonthly",
+     "price": 15.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1605585211"
+    },
+    {
+     "tier": "VIP",
+     "cycle": "yearly",
+     "price": 88.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1605585211",
+     "note": "连续包年"
+    }
+   ],
+   "aliases": [
+    "汽水"
+   ],
+   "logo": "logo_qishuimusic",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat"
+    ],
+    "steps": "在哪付的款就去哪取消：苹果付款去 iPhone 设置›Apple账户›订阅；支付宝去 我的›设置›支付设置›免密支付/自动扣款›关闭服务；微信去 我›服务›钱包›支付设置›自动续费›关闭扣费服务。",
+    "source": "https://z-qishui.douyin.com/deGr6",
+    "verified": false
+   }
+  },
+  {
+   "id": "miguvideo",
+   "name": "咪咕视频",
+   "category": "video",
+   "brandColor": "#E6002D",
+   "symbol": "sportscourt.fill",
+   "plans": [
+    {
+     "tier": "VIP",
+     "cycle": "autoMonthly",
+     "price": 25.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id787130974"
+    },
+    {
+     "tier": "钻石会员",
+     "cycle": "autoMonthly",
+     "price": 25.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id787130974",
+     "note": "另有18元连续包月SKU及首月特惠"
+    }
+   ],
+   "aliases": [
+    "咪咕"
+   ],
+   "logo": "logo_miguvideo",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat"
+    ],
+    "steps": "在哪付的款就去哪取消：苹果付款去 iPhone 设置›Apple账户›订阅；支付宝去 我的›设置›支付设置›免密支付/自动扣款›关闭服务；微信去 我›服务›钱包›支付设置›自动续费›关闭扣费服务。话费开通找10086。",
+    "source": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_51857.html",
+    "verified": false
+   }
+  },
+  {
+   "id": "baidu_netdisk",
+   "name": "百度网盘",
+   "category": "cloud",
+   "brandColor": "#06A7FF",
+   "symbol": "externaldrive.fill.badge.icloud",
+   "plans": [
+    {
+     "tier": "会员",
+     "cycle": "autoMonthly",
+     "price": 19.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id547166701",
+     "note": "IAP「会员(1个月-自动续费)」"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "autoMonthly",
+     "price": 25.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id547166701",
+     "note": "App Store IAP「自动续费超级会员（1个月）」；首月特惠¥18。App描述文字仍写连续包月30/包季88/包年328，与IAP标价不一致，以IAP为准"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "monthly",
+     "price": 40.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id547166701",
+     "note": "App Store IAP「超级会员(1个月)」单月非续费"
+    },
+    {
+     "tier": "会员",
+     "cycle": "quarterly",
+     "price": 30.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id547166701",
+     "note": "IAP「会员(3个月)」"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "quarterly",
+     "price": 68.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id547166701",
+     "note": "连续包季（自动续费3个月）"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "yearly",
+     "price": 263.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id547166701",
+     "note": "连续包年（自动续费12个月）；网页/安卓官方年卡标价据IT之家为298元"
+    }
+   ],
+   "aliases": [
+    "百度网盘",
+    "baidu"
+   ],
+   "logo": "logo_baidu_netdisk",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app",
+     "web"
+    ],
+    "steps": "百度网盘App›我的›会员中心›管理自动续费›取消；网页登录官网个人中心›取消自动续费。苹果付款去 iPhone 设置›Apple账户›订阅取消；支付宝/微信付款也可在其自动扣款/自动续费里关闭。",
+    "url": "https://pan.baidu.com/buy/center",
+    "source": "https://pan.baidu.com/disk/autoduty",
+    "verified": true
+   }
+  },
+  {
+   "id": "aliyun_drive",
+   "name": "阿里云盘",
+   "category": "cloud",
+   "brandColor": "#637DFF",
+   "symbol": "icloud.fill",
+   "plans": [
+    {
+     "tier": "会员",
+     "cycle": "autoMonthly",
+     "price": 16.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1494661473",
+     "note": "IAP「会员连续包月」"
+    },
+    {
+     "tier": "超级会员 8TB",
+     "cycle": "autoMonthly",
+     "price": 20.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1494661473",
+     "note": "IAP「8TB超级会员连续包月」¥20；App描述写18元/月，存在差异"
+    },
+    {
+     "tier": "会员",
+     "cycle": "monthly",
+     "price": 22.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1494661473",
+     "note": "IAP「会员单月」"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "monthly",
+     "price": 30.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1494661473",
+     "note": "IAP「超级会员单月」"
+    },
+    {
+     "tier": "超级会员 8TB",
+     "cycle": "yearly",
+     "price": 168.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1494661473",
+     "note": "连续包年"
+    }
+   ],
+   "aliases": [
+    "阿里云盘",
+    "aliyun"
+   ],
+   "logo": "logo_aliyun_drive",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay"
+    ],
+    "steps": "支付宝›我的›设置›支付设置›免密支付/自动扣款›阿里云盘会员›关闭服务。苹果付款去 iPhone 设置›Apple账户›订阅取消。安卓也可在 阿里云盘›我的›帮助与反馈 找客服取消。",
+    "source": "https://terms.alicdn.com/legal-agreement/terms/product/20220722172209928/20220722172209928.html",
+    "verified": true
+   }
+  },
+  {
+   "id": "quark_netdisk",
+   "name": "夸克网盘",
+   "category": "cloud",
+   "brandColor": "#2E5BFF",
+   "symbol": "icloud.and.arrow.up.fill",
+   "plans": [
+    {
+     "tier": "SVIP",
+     "cycle": "autoMonthly",
+     "price": 20.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6755949705",
+     "note": "App Store同时列有¥20与¥25两个「SVIP 连续包月」商品，¥20较常见；以App内为准"
+    },
+    {
+     "tier": "SVIP+",
+     "cycle": "autoMonthly",
+     "price": 29.9,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6755949705"
+    },
+    {
+     "tier": "SVIP",
+     "cycle": "monthly",
+     "price": 25.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6755949705",
+     "note": "IAP「SVIP 1个月」；IT之家亦称月卡25元"
+    }
+   ],
+   "aliases": [
+    "夸克",
+    "quark"
+   ],
+   "logo": "logo_quark_netdisk",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "web"
+    ],
+    "steps": "网页登录夸克网盘个人中心›取消自动续费。苹果付款去 iPhone 设置›Apple账户›订阅取消；支付宝/微信付款也可在其自动扣款/自动续费里关闭。",
+    "source": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20230516142220841/20230516142220841.html",
+    "verified": false
+   }
+  },
+  {
+   "id": "wps",
+   "name": "WPS 会员",
+   "category": "productivity",
+   "brandColor": "#E33E33",
+   "symbol": "doc.richtext.fill",
+   "plans": [
+    {
+     "tier": "会员",
+     "cycle": "autoMonthly",
+     "price": 9.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id599852710"
+    },
+    {
+     "tier": "稻壳会员",
+     "cycle": "autoMonthly",
+     "price": 15.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id599852710"
+    },
+    {
+     "tier": "大会员",
+     "cycle": "autoMonthly",
+     "price": 32.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id599852710"
+    },
+    {
+     "tier": "会员",
+     "cycle": "monthly",
+     "price": 12.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id599852710",
+     "note": "IAP「1个月WPS会员」"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "monthly",
+     "price": 28.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id599852710",
+     "note": "IAP「WPS超级会员1个月」"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "quarterly",
+     "price": 54.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id599852710",
+     "note": "IAP「WPS超级会员连续包季」。超级会员连续包月有¥21与¥30两个商品，无法确定标准价故未收录"
+    },
+    {
+     "tier": "会员",
+     "cycle": "yearly",
+     "price": 79.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id599852710",
+     "note": "连续包年"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_wps",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app",
+     "web"
+    ],
+    "steps": "安卓：WPS›我›钱包›续费管理›取消；电脑客户端：头像›钱包›续费管理；网页会员中心›我的VIP›取消续费。苹果付款去 iPhone 设置›Apple账户›订阅取消；支付宝/微信付款也可在其自动扣款/自动续费里关闭。",
+    "source": "https://plus.wps.cn/blog/p94841.html",
+    "verified": true
+   }
+  },
+  {
+   "id": "yinxiang",
+   "name": "印象笔记",
+   "category": "productivity",
+   "brandColor": "#00A82D",
+   "symbol": "note.text",
+   "plans": [
+    {
+     "tier": "标准帐户",
+     "cycle": "autoMonthly",
+     "price": 12.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1356054761",
+     "note": "App Store「按月订购」自动续订"
+    },
+    {
+     "tier": "标准帐户",
+     "cycle": "yearly",
+     "price": 98.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1356054761"
+    },
+    {
+     "tier": "高级帐户",
+     "cycle": "yearly",
+     "price": 148.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1356054761",
+     "note": "另有¥168的同名商品；高级帐户按月有¥18/¥20两个商品未收录"
+    },
+    {
+     "tier": "专业帐户",
+     "cycle": "yearly",
+     "price": 198.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1356054761",
+     "note": "专业帐户按月有¥24/¥26两个商品未收录"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_yinxiang",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "web"
+    ],
+    "steps": "支付宝付款：登录印象笔记网站›设置›帐户一览›帐户类型›管理订阅›关闭，或在支付宝关闭；微信付款在微信 自动续费 关闭。苹果付款去 iPhone 设置›Apple账户›订阅取消。",
+    "source": "https://www.yinxiang.com/new/legal/tos/verse/",
+    "verified": false
+   }
+  },
+  {
+   "id": "jd_plus",
+   "name": "京东 PLUS",
+   "category": "shopping",
+   "brandColor": "#E1251B",
+   "symbol": "cart.fill",
+   "appStoreSearch": "京东",
+   "plans": [
+    {
+     "tier": "PLUS 京典年卡",
+     "cycle": "yearly",
+     "price": 198.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://dir.jd.com/guide/jd-geo-guide-plus-jing-dian-nian-ka-tao-zhuang-v1",
+     "note": "官方参考价；老会员续费/大促常有更低优惠价，以京东下单页为准。联名卡多为限时活动价，未收录"
+    }
+   ],
+   "aliases": [
+    "jd",
+    "jingdong",
+    "plus",
+    "京东"
+   ],
+   "logo": "logo_jd_plus",
+   "cancel": {
+    "via": [
+     "app"
+    ],
+    "steps": "京东App›我的›PLUS会员›我的PLUS（或设置）›关闭“自动付费/过期自动付费”开关。目前只能在京东App内关闭。",
+    "source": "https://help.jd.com/user/issue/894-3368.html",
+    "verified": true
+   }
+  },
+  {
+   "id": "taobao_88vip",
+   "name": "淘宝 88VIP",
+   "category": "shopping",
+   "brandColor": "#FF5000",
+   "symbol": null,
+   "appStoreSearch": "淘宝",
+   "plans": [
+    {
+     "tier": "生活卡/购物卡（淘气值≥1000）",
+     "cycle": "yearly",
+     "price": 88.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://post.smzdm.com/p/a82orl9n/",
+     "note": "年卡；淘气值≥1000可开，第三方2026年资料，以淘宝App为准"
+    },
+    {
+     "tier": "全能卡（淘气值≥1000）",
+     "cycle": "yearly",
+     "price": 168.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://post.smzdm.com/p/a82orl9n/",
+     "note": "年卡；生活+购物权益合一，第三方2026年资料"
+    },
+    {
+     "tier": "88VIP（淘气值<1000）",
+     "cycle": "yearly",
+     "price": 888.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://post.smzdm.com/p/a82orl9n/",
+     "note": "淘气值不足1000需888元/年，第三方2026年资料"
+    }
+   ],
+   "aliases": [
+    "88vip",
+    "taobao",
+    "天猫",
+    "淘宝",
+    "阿里"
+   ],
+   "cancel": {
+    "via": [
+     "alipay"
+    ],
+    "steps": "支付宝›我的›设置›支付设置›免密支付/自动扣款›找到88VIP›关闭服务；也可在淘宝 88VIP 会员页查找续费管理。",
+    "source": "https://consumer.huawei.com/cn/support/content/zh-cn00729195",
+    "verified": false
+   }
+  },
+  {
+   "id": "keep",
+   "name": "Keep 会员",
+   "category": "fitness",
+   "brandColor": "#584F60",
+   "symbol": "figure.run",
+   "plans": [
+    {
+     "tier": "会员",
+     "cycle": "autoMonthly",
+     "price": 19.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id952694580"
+    },
+    {
+     "tier": "直播畅练卡",
+     "cycle": "autoMonthly",
+     "price": 28.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id952694580"
+    },
+    {
+     "tier": "超级 AI 会员",
+     "cycle": "autoMonthly",
+     "price": 68.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id952694580"
+    },
+    {
+     "tier": "会员",
+     "cycle": "quarterly",
+     "price": 58.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id952694580",
+     "note": "连续包季"
+    },
+    {
+     "tier": "直播畅练卡",
+     "cycle": "quarterly",
+     "price": 70.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id952694580"
+    },
+    {
+     "tier": "超级 AI 会员",
+     "cycle": "quarterly",
+     "price": 188.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id952694580",
+     "note": "连续包季"
+    },
+    {
+     "tier": "会员",
+     "cycle": "yearly",
+     "price": 218.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id952694580",
+     "note": "连续包年"
+    },
+    {
+     "tier": "直播畅练卡",
+     "cycle": "yearly",
+     "price": 273.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id952694580"
+    },
+    {
+     "tier": "超级 AI 会员",
+     "cycle": "yearly",
+     "price": 648.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id952694580",
+     "note": "连续包年"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_keep",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat"
+    ],
+    "steps": "在哪付的款就去哪取消：苹果付款去 iPhone 设置›Apple账户›订阅；支付宝去 我的›设置›支付设置›免密支付/自动扣款›关闭服务；微信去 我›服务›钱包›支付设置›自动续费›关闭扣费服务。",
+    "source": "https://show.gotokeep.com/guide/5bed6d36308f0a688db5c891/book/5be92c805f1d9565b7831659",
+    "verified": false
+   }
+  },
+  {
+   "id": "dedao",
+   "name": "得到",
+   "category": "education",
+   "brandColor": "#FF6B00",
+   "symbol": "book.fill",
+   "plans": [
+    {
+     "tier": "电子书会员",
+     "cycle": "autoMonthly",
+     "price": 21.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1016323413"
+    },
+    {
+     "tier": "听书VIP",
+     "cycle": "autoMonthly",
+     "price": 35.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1016323413"
+    },
+    {
+     "tier": "AI学习圈",
+     "cycle": "autoMonthly",
+     "price": 39.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1016323413",
+     "note": "首月9元，次月起39元/月"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_dedao",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat"
+    ],
+    "steps": "在哪付的款就去哪取消：苹果付款去 iPhone 设置›Apple账户›订阅；支付宝去 我的›设置›支付设置›免密支付/自动扣款›关闭服务；微信去 我›服务›钱包›支付设置›自动续费›关闭扣费服务。",
+    "source": "https://consumer.huawei.com/cn/support/content/zh-cn00729195",
+    "verified": false
+   }
+  },
+  {
+   "id": "zhihu_yanxuan",
+   "name": "知乎盐选会员",
+   "category": "education",
+   "brandColor": "#056DE8",
+   "symbol": "text.book.closed.fill",
+   "plans": [
+    {
+     "tier": "盐选会员",
+     "cycle": "autoMonthly",
+     "price": 19.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id432274380"
+    },
+    {
+     "tier": "盐选会员",
+     "cycle": "monthly",
+     "price": 19.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id432274380",
+     "note": "月卡（非续费）"
+    },
+    {
+     "tier": "盐选会员",
+     "cycle": "quarterly",
+     "price": 53.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id432274380",
+     "note": "季卡/连续季卡同价"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_zhihu_yanxuan",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat"
+    ],
+    "steps": "在哪付的款就去哪取消：苹果付款去 iPhone 设置›Apple账户›订阅；支付宝去 我的›设置›支付设置›免密支付/自动扣款›关闭服务；微信去 我›服务›钱包›支付设置›自动续费›关闭扣费服务。",
+    "source": "https://www.zhihu.com/question/317840887",
+    "verified": false
+   }
+  },
+  {
+   "id": "qq_svip",
+   "name": "QQ 超级会员",
+   "category": "social",
+   "brandColor": "#12B7F5",
+   "symbol": "bubble.left.and.bubble.right.fill",
+   "plans": [
+    {
+     "tier": "黄钻",
+     "cycle": "autoMonthly",
+     "price": 10.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id444934666"
+    },
+    {
+     "tier": "QQ会员",
+     "cycle": "autoMonthly",
+     "price": 12.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id444934666"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "autoMonthly",
+     "price": 19.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id444934666"
+    },
+    {
+     "tier": "QQ会员",
+     "cycle": "monthly",
+     "price": 12.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id444934666"
+    },
+    {
+     "tier": "黄钻",
+     "cycle": "monthly",
+     "price": 12.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id444934666"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "monthly",
+     "price": 25.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id444934666",
+     "note": "IAP「1个月超级会员」非续费"
+    },
+    {
+     "tier": "QQ会员",
+     "cycle": "quarterly",
+     "price": 30.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id444934666"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "quarterly",
+     "price": 60.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id444934666",
+     "note": "连续包月服务3个月档"
+    },
+    {
+     "tier": "QQ会员",
+     "cycle": "yearly",
+     "price": 118.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id444934666",
+     "note": "12个月档；另有6个月60元"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "yearly",
+     "price": 238.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id444934666",
+     "note": "连续包月服务12个月档（App描述）；另有6个月118元"
+    }
+   ],
+   "aliases": [
+    "qq会员",
+    "超级会员",
+    "svip"
+   ],
+   "logo": "logo_qq_svip",
+   "cancel": {
+    "via": [
+     "appstore",
+     "wechat",
+     "web"
+    ],
+    "steps": "浏览器登录 pay.qq.com›我的服务›超级会员›关闭自动续费；微信付款也可在微信 自动续费 关闭。苹果付款去 iPhone 设置›Apple账户›订阅取消。话费开通找运营商。",
+    "url": "https://pay.qq.com/h5/myservice.shtml",
+    "source": "https://kf.qq.com/touch/faq/181121YnquaU181121UnQbaM.html",
+    "verified": false
+   }
+  },
+  {
+   "id": "weibo_vip",
+   "name": "微博会员",
+   "category": "social",
+   "brandColor": "#E6162D",
+   "symbol": "person.crop.circle.badge.checkmark",
+   "plans": [
+    {
+     "tier": "会员",
+     "cycle": "autoMonthly",
+     "price": 12.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id350962117"
+    },
+    {
+     "tier": "高级会员",
+     "cycle": "autoMonthly",
+     "price": 25.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id350962117"
+    },
+    {
+     "tier": "会员",
+     "cycle": "monthly",
+     "price": 12.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id350962117"
+    },
+    {
+     "tier": "会员",
+     "cycle": "quarterly",
+     "price": 30.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id350962117"
+    },
+    {
+     "tier": "会员",
+     "cycle": "yearly",
+     "price": 118.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id350962117",
+     "note": "连续包年；另有半年60元"
+    }
+   ],
+   "aliases": [
+    "微博"
+   ],
+   "logo": "logo_weibo_vip",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat"
+    ],
+    "steps": "在哪付的款就去哪取消：苹果付款去 iPhone 设置›Apple账户›订阅；支付宝去 我的›设置›支付设置›免密支付/自动扣款›关闭服务；微信去 我›服务›钱包›支付设置›自动续费›关闭扣费服务。",
+    "source": "https://kefu.weibo.com/faqdetail?id=20569",
+    "verified": false
+   }
+  },
+  {
+   "id": "doubao",
+   "name": "豆包专业版",
+   "category": "ai",
+   "brandColor": "#3C6CFF",
+   "symbol": "sparkles",
+   "plans": [
+    {
+     "tier": "标准套餐",
+     "cycle": "autoMonthly",
+     "price": 68.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6459478672",
+     "note": "学生认证连续包月38元"
+    },
+    {
+     "tier": "加强套餐",
+     "cycle": "autoMonthly",
+     "price": 200.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6459478672"
+    },
+    {
+     "tier": "高级套餐",
+     "cycle": "autoMonthly",
+     "price": 500.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6459478672",
+     "note": "App描述称「专业版」档"
+    },
+    {
+     "tier": "标准套餐",
+     "cycle": "monthly",
+     "price": 80.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6459478672",
+     "note": "IAP「标准套餐 · 1个月」"
+    },
+    {
+     "tier": "标准套餐",
+     "cycle": "yearly",
+     "price": 688.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6459478672",
+     "note": "连续包年"
+    },
+    {
+     "tier": "加强套餐",
+     "cycle": "yearly",
+     "price": 2048.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6459478672"
+    },
+    {
+     "tier": "高级套餐",
+     "cycle": "yearly",
+     "price": 5088.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6459478672"
+    }
+   ],
+   "aliases": [
+    "豆包"
+   ],
+   "logo": "logo_doubao",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app",
+     "web"
+    ],
+    "steps": "豆包App›设置›豆包订阅›自动续费›取消；网页左侧栏›豆包订阅。苹果付款去 iPhone 设置›Apple账户›订阅取消；支付宝/微信/抖音付款也可在其自动扣款里解约。",
+    "source": "https://www.doubao.com/legal/ey01",
+    "verified": true
+   }
+  },
+  {
+   "id": "kimi",
+   "name": "Kimi 会员",
+   "category": "ai",
+   "brandColor": "#000000",
+   "symbol": "moon.stars.fill",
+   "plans": [
+    {
+     "tier": "Go",
+     "cycle": "autoMonthly",
+     "price": 49.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.kimi.com/zh-hans/help/membership/membership-pricing"
+    },
+    {
+     "tier": "Plus",
+     "cycle": "autoMonthly",
+     "price": 99.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.kimi.com/zh-hans/help/membership/membership-pricing"
+    },
+    {
+     "tier": "Pro",
+     "cycle": "autoMonthly",
+     "price": 199.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.kimi.com/zh-hans/help/membership/membership-pricing"
+    },
+    {
+     "tier": "Max",
+     "cycle": "autoMonthly",
+     "price": 699.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.kimi.com/zh-hans/help/membership/membership-pricing"
+    },
+    {
+     "tier": "Ultra",
+     "cycle": "autoMonthly",
+     "price": 1399.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.kimi.com/zh-hans/help/membership/membership-pricing"
+    },
+    {
+     "tier": "Go",
+     "cycle": "yearly",
+     "price": 468.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.kimi.com/zh-hans/help/membership/membership-pricing",
+     "note": "按年一次性付费"
+    },
+    {
+     "tier": "Plus",
+     "cycle": "yearly",
+     "price": 948.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.kimi.com/zh-hans/help/membership/membership-pricing",
+     "note": "按年一次性付费"
+    },
+    {
+     "tier": "Pro",
+     "cycle": "yearly",
+     "price": 1908.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.kimi.com/zh-hans/help/membership/membership-pricing",
+     "note": "按年一次性付费"
+    },
+    {
+     "tier": "Max",
+     "cycle": "yearly",
+     "price": 6708.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.kimi.com/zh-hans/help/membership/membership-pricing",
+     "note": "按年一次性付费"
+    },
+    {
+     "tier": "Ultra",
+     "cycle": "yearly",
+     "price": 13428.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.kimi.com/zh-hans/help/membership/membership-pricing",
+     "note": "按年一次性付费"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_kimi",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app",
+     "web"
+    ],
+    "steps": "Kimi App/网页›设置›订阅管理›取消自动续费。苹果付款去 iPhone 设置›Apple账户›订阅取消；支付宝在免密支付/自动扣款找“Kimi 会员”关闭；微信在账单搜“月之暗面”›管理扣费服务。",
+    "url": "https://www.kimi.com/zh-cn/help/membership/membership-cancel-subscription",
+    "source": "https://www.kimi.com/zh-cn/help/membership/membership-cancel-subscription",
+    "verified": true
+   }
+  },
+  {
+   "id": "qwen",
+   "name": "千问会员",
+   "category": "ai",
+   "brandColor": "#615CED",
+   "symbol": "wand.and.stars",
+   "plans": [
+    {
+     "tier": "高级会员",
+     "cycle": "yearly",
+     "price": 200.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.bbtnews.com.cn/2026/0811/601842.shtml",
+     "note": "第三方来源（北京商报，2026-08）连续包年"
+    },
+    {
+     "tier": "精英会员",
+     "cycle": "yearly",
+     "price": 568.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.bbtnews.com.cn/2026/0811/601842.shtml",
+     "note": "第三方来源（北京商报，2026-08）连续包年"
+    },
+    {
+     "tier": "旗舰会员",
+     "cycle": "yearly",
+     "price": 1499.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.bbtnews.com.cn/2026/0811/601842.shtml",
+     "note": "第三方来源（北京商报，2026-08）连续包年"
+    },
+    {
+     "tier": "高级会员",
+     "cycle": "autoMonthly",
+     "price": 19.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6466733523"
+    },
+    {
+     "tier": "精英会员",
+     "cycle": "autoMonthly",
+     "price": 49.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6466733523"
+    },
+    {
+     "tier": "旗舰会员",
+     "cycle": "autoMonthly",
+     "price": 128.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6466733523"
+    }
+   ],
+   "aliases": [
+    "千问",
+    "通义"
+   ],
+   "logo": "logo_qwen",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "app",
+     "web"
+    ],
+    "steps": "千问App/网页›会员中心›我的订阅›订阅记录›取消订阅。苹果付款去 iPhone 设置›Apple账户›订阅取消；支付宝付款也可在 免密支付/自动扣款 关闭千问会员。",
+    "source": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260728154300619/20260728154300619.html",
+    "verified": true
+   }
+  },
+  {
+   "id": "iflyrec",
+   "name": "讯飞听见",
+   "category": "productivity",
+   "brandColor": "#2C7BF6",
+   "symbol": "waveform",
+   "plans": [
+    {
+     "tier": "录音转写包",
+     "cycle": "autoMonthly",
+     "price": 18.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1269000865",
+     "note": "首月6元，次月起18元"
+    },
+    {
+     "tier": "畅享包",
+     "cycle": "autoMonthly",
+     "price": 88.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1269000865",
+     "note": "首月79元，次月起88元"
+    },
+    {
+     "tier": "录音转写包",
+     "cycle": "monthly",
+     "price": 25.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1269000865"
+    },
+    {
+     "tier": "畅享包",
+     "cycle": "monthly",
+     "price": 98.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1269000865"
+    },
+    {
+     "tier": "录音转写包",
+     "cycle": "yearly",
+     "price": 168.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1269000865"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_iflyrec",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "app"
+    ],
+    "steps": "讯飞听见App›进入对应商品购买页›底部“续费管理”›取消连续包月。苹果付款去 iPhone 设置›Apple账户›订阅取消；支付宝在 免密支付/自动扣款 选“讯飞听见自动续费”取消。",
+    "source": "https://m.iflyrec.com/help/renewalAgreement.html",
+    "verified": true
+   }
+  },
+  {
+   "id": "baidu_wenku",
+   "name": "百度文库",
+   "category": "education",
+   "brandColor": "#2932E1",
+   "symbol": "doc.text.magnifyingglass",
+   "plans": [
+    {
+     "tier": "VIP",
+     "cycle": "autoMonthly",
+     "price": 18.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id426340811",
+     "note": "另有¥30的「连续包月」商品，可能为更高档位"
+    },
+    {
+     "tier": "VIP",
+     "cycle": "yearly",
+     "price": 98.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id426340811",
+     "note": "IAP「12个月VIP」"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_baidu_wenku",
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://www.pconline.com.cn/ask/22713.html",
+    "verified": false
+   }
+  },
+  {
+   "id": "icloud_plus",
+   "name": "iCloud+",
+   "category": "apple",
+   "brandColor": "#3693F3",
+   "symbol": "icloud.fill",
+   "plans": [
+    {
+     "tier": "50GB",
+     "cycle": "autoMonthly",
+     "price": 6.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://support.apple.com/zh-cn/108047"
+    },
+    {
+     "tier": "200GB",
+     "cycle": "autoMonthly",
+     "price": 21.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://support.apple.com/zh-cn/108047"
+    },
+    {
+     "tier": "2TB",
+     "cycle": "autoMonthly",
+     "price": 68.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://support.apple.com/zh-cn/108047"
+    },
+    {
+     "tier": "6TB",
+     "cycle": "autoMonthly",
+     "price": 198.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://support.apple.com/zh-cn/108047"
+    },
+    {
+     "tier": "12TB",
+     "cycle": "autoMonthly",
+     "price": 398.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://support.apple.com/zh-cn/108047"
+    }
+   ],
+   "aliases": [
+    "icloud",
+    "apple"
+   ],
+   "cancel": {
+    "via": [
+     "appstore"
+    ],
+    "steps": "设置 › 顶部你的姓名(Apple 账户) › 订阅 › iCloud+ › 取消订阅，或点“查看所有方案”降级。",
+    "url": "https://support.apple.com/zh-cn/ht207594",
+    "source": "https://support.apple.com/zh-cn/ht207594",
+    "verified": true
+   }
+  },
+  {
+   "id": "apple_music",
+   "name": "Apple Music",
+   "category": "music",
+   "brandColor": "#FA243C",
+   "symbol": "music.note",
+   "plans": [
+    {
+     "tier": "学生",
+     "cycle": "autoMonthly",
+     "price": 7.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.apple.com.cn/apple-music/"
+    },
+    {
+     "tier": "个人",
+     "cycle": "autoMonthly",
+     "price": 12.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.apple.com.cn/apple-music/",
+     "note": "新用户有免费试用"
+    },
+    {
+     "tier": "家庭",
+     "cycle": "autoMonthly",
+     "price": 20.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.apple.com.cn/apple-music/",
+     "note": "新用户有免费试用"
+    }
+   ],
+   "aliases": [
+    "apple music"
+   ],
+   "logo": "logo_apple_music",
+   "cancel": {
+    "via": [
+     "appstore"
+    ],
+    "steps": "设置 › 顶部你的姓名(Apple 账户) › 订阅 › Apple Music › 取消订阅。",
+    "url": "https://support.apple.com/zh-cn/118428",
+    "source": "https://support.apple.com/zh-cn/118428",
+    "verified": true
+   }
+  },
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "category": "ai",
+   "brandColor": "#10A37F",
+   "symbol": "bubble.left.and.text.bubble.right",
+   "plans": [
+    {
+     "tier": "Go",
+     "cycle": "monthly",
+     "price": 8.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://openai.com/index/introducing-chatgpt-go",
+     "note": "Ad-supported in US; localized pricing in some markets"
+    },
+    {
+     "tier": "Plus",
+     "cycle": "monthly",
+     "price": 20.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+     "note": "No annual plan for personal tiers"
+    },
+    {
+     "tier": "Pro 100",
+     "cycle": "monthly",
+     "price": 100.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://help.openai.com/articles/9793128"
+    },
+    {
+     "tier": "Pro 200",
+     "cycle": "monthly",
+     "price": 200.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://help.openai.com/articles/9793128"
+    },
+    {
+     "tier": "Pro 500",
+     "cycle": "monthly",
+     "price": 500.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://help.openai.com/articles/9793128"
+    }
+   ],
+   "aliases": [
+    "openai",
+    "gpt"
+   ],
+   "logo": "logo_chatgpt",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "chatgpt.com › 头像菜单 › 设置(Settings) › 账单(Billing) › 取消方案(Cancel plan) › 取消(Cancel)。",
+    "url": "https://help.openai.com/en/articles/7232927",
+    "source": "https://help.openai.com/en/articles/7232927",
+    "verified": true
+   }
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "category": "ai",
+   "brandColor": "#D97757",
+   "symbol": "sparkle",
+   "plans": [
+    {
+     "tier": "Pro",
+     "cycle": "monthly",
+     "price": 20.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://claude.com/pricing"
+    },
+    {
+     "tier": "Max 5x",
+     "cycle": "monthly",
+     "price": 100.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://claude.com/pricing",
+     "note": "Listed as 'Max' on pricing page"
+    },
+    {
+     "tier": "Max 20x",
+     "cycle": "monthly",
+     "price": 200.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://claude.com/pricing",
+     "note": "Listed as 'Ultra' on pricing page (max_20x)"
+    },
+    {
+     "tier": "Pro",
+     "cycle": "yearly",
+     "price": 200.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://claude.com/pricing",
+     "note": "$17/mo equivalent, billed up front"
+    },
+    {
+     "tier": "Pro",
+     "cycle": "monthly",
+     "price": 20.0,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id6473753684",
+     "note": "US App Store"
+    },
+    {
+     "tier": "Max 5x",
+     "cycle": "monthly",
+     "price": 124.99,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id6473753684",
+     "note": "US App Store, 'Claude Max - Monthly'"
+    },
+    {
+     "tier": "Max 20x",
+     "cycle": "monthly",
+     "price": 249.99,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id6473753684",
+     "note": "US App Store, 'Claude Ultra - Monthly'"
+    },
+    {
+     "tier": "Pro",
+     "cycle": "yearly",
+     "price": 214.99,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id6473753684",
+     "note": "US App Store"
+    }
+   ],
+   "aliases": [
+    "anthropic"
+   ],
+   "logo": "logo_claude",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "claude.ai 左下角头像 › 设置(Settings) › 账单(Billing) › 取消(Cancel)。",
+    "url": "https://claude.ai/settings/billing",
+    "source": "https://support.claude.com/en/articles/8325617",
+    "verified": true
+   }
+  },
+  {
+   "id": "gemini",
+   "name": "Google Gemini (Google AI)",
+   "category": "ai",
+   "brandColor": "#4285F4",
+   "symbol": "sparkles",
+   "plans": [
+    {
+     "tier": "AI Plus",
+     "cycle": "monthly",
+     "price": 4.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://gemini.google/subscriptions/",
+     "note": "iOS listing shows 400 GB storage for this tier"
+    },
+    {
+     "tier": "AI Pro",
+     "cycle": "monthly",
+     "price": 19.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://gemini.google/subscriptions/",
+     "note": "Includes 5 TB storage"
+    },
+    {
+     "tier": "AI Ultra (5x)",
+     "cycle": "monthly",
+     "price": 99.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://gemini.google/subscriptions/"
+    },
+    {
+     "tier": "AI Ultra (20x)",
+     "cycle": "monthly",
+     "price": 199.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://gemini.google/subscriptions/",
+     "note": "iOS lists 'Google AI Ultra (30 TB)' at $199.99"
+    },
+    {
+     "tier": "AI Pro",
+     "cycle": "yearly",
+     "price": 199.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://9to5google.com/2025/06/25/google-ai-pro-annual-subscription/",
+     "note": "Third-party (2025) report of official annual price; not shown on Google's page"
+    }
+   ],
+   "aliases": [
+    "google"
+   ],
+   "logo": "logo_gemini",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "打开 one.google.com › 设置(Settings) › 取消会员资格(Cancel membership) › 确认。",
+    "url": "https://one.google.com/settings",
+    "source": "https://support.google.com/googleone/answer/9056360",
+    "verified": true
+   }
+  },
+  {
+   "id": "perplexity",
+   "name": "Perplexity",
+   "category": "ai",
+   "brandColor": "#20808D",
+   "symbol": "magnifyingglass.circle",
+   "plans": [
+    {
+     "tier": "Max",
+     "cycle": "yearly",
+     "price": 2000.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.finout.io/blog/perplexity-pricing-in-2026",
+     "note": "Third-party 2026; annual Max only on perplexity.ai"
+    },
+    {
+     "tier": "Pro",
+     "cycle": "monthly",
+     "price": 20.0,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id1668000334",
+     "note": "US App Store; official page didn't render"
+    },
+    {
+     "tier": "Max",
+     "cycle": "monthly",
+     "price": 200.0,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id1668000334",
+     "note": "US App Store"
+    },
+    {
+     "tier": "Pro",
+     "cycle": "yearly",
+     "price": 200.0,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id1668000334",
+     "note": "US App Store"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_perplexity",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "perplexity.ai › 设置(Settings) › 订阅(Subscription) › 管理订阅(Manage subscription) › 取消订阅(Cancel subscription)。",
+    "url": "https://www.perplexity.ai/help-center/en/articles/10354283-canceling-a-subscription",
+    "source": "https://www.perplexity.ai/help-center/en/articles/10354283-canceling-a-subscription",
+    "verified": true
+   }
+  },
+  {
+   "id": "cursor",
+   "name": "Cursor (Grok Build)",
+   "category": "developer",
+   "brandColor": "#000000",
+   "symbol": "chevron.left.forwardslash.chevron.right",
+   "plans": [
+    {
+     "tier": "Plus",
+     "cycle": "monthly",
+     "price": 8.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.grok.com/x-subscription/pricing",
+     "note": "Cursor became Grok Build (Nov 2026); sold via The X Subscription. cursor.com/pricing redirects to grok.com/pricing"
+    },
+    {
+     "tier": "Pro (legacy)",
+     "cycle": "monthly",
+     "price": 20.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://costgoat.com/pricing/cursor",
+     "note": "Third-party (Dec 2026); legacy plan for existing subscribers only"
+    },
+    {
+     "tier": "Premium",
+     "cycle": "monthly",
+     "price": 30.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.grok.com/x-subscription/pricing",
+     "note": "Cursor became Grok Build (Nov 2026); sold via The X Subscription. cursor.com/pricing redirects to grok.com/pricing"
+    },
+    {
+     "tier": "Pro+ (legacy)",
+     "cycle": "monthly",
+     "price": 60.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://costgoat.com/pricing/cursor",
+     "note": "Third-party (Dec 2026); legacy, existing subscribers only"
+    },
+    {
+     "tier": "Super",
+     "cycle": "monthly",
+     "price": 100.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.grok.com/x-subscription/pricing",
+     "note": "Cursor became Grok Build (Nov 2026); sold via The X Subscription. cursor.com/pricing redirects to grok.com/pricing"
+    },
+    {
+     "tier": "Ultra",
+     "cycle": "monthly",
+     "price": 200.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.grok.com/x-subscription/pricing",
+     "note": "Cursor became Grok Build (Nov 2026); sold via The X Subscription. cursor.com/pricing redirects to grok.com/pricing"
+    },
+    {
+     "tier": "Ultra (legacy)",
+     "cycle": "monthly",
+     "price": 200.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://costgoat.com/pricing/cursor",
+     "note": "Third-party (Dec 2026); legacy, existing subscribers only"
+    },
+    {
+     "tier": "Plus",
+     "cycle": "yearly",
+     "price": 80.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.grok.com/x-subscription/pricing",
+     "note": "Cursor became Grok Build (Nov 2026); sold via The X Subscription. cursor.com/pricing redirects to grok.com/pricing"
+    },
+    {
+     "tier": "Premium",
+     "cycle": "yearly",
+     "price": 300.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.grok.com/x-subscription/pricing",
+     "note": "Cursor became Grok Build (Nov 2026); sold via The X Subscription. cursor.com/pricing redirects to grok.com/pricing"
+    },
+    {
+     "tier": "Super",
+     "cycle": "yearly",
+     "price": 1000.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.grok.com/x-subscription/pricing",
+     "note": "Cursor became Grok Build (Nov 2026); sold via The X Subscription. cursor.com/pricing redirects to grok.com/pricing"
+    },
+    {
+     "tier": "Ultra",
+     "cycle": "yearly",
+     "price": 2000.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.grok.com/x-subscription/pricing",
+     "note": "Cursor became Grok Build (Nov 2026); sold via The X Subscription. cursor.com/pricing redirects to grok.com/pricing"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_cursor",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "打开 grok.com/dashboard › 账单与发票(Billing & invoices) › 当前方案的选项菜单 › 按提示取消。",
+    "url": "https://grok.com/dashboard",
+    "source": "https://docs.grok.com/x-subscription/cancel",
+    "verified": true
+   }
+  },
+  {
+   "id": "github-copilot",
+   "name": "GitHub Copilot",
+   "category": "developer",
+   "brandColor": "#24292F",
+   "symbol": "chevron.left.forwardslash.chevron.right",
+   "plans": [
+    {
+     "tier": "Pro",
+     "cycle": "monthly",
+     "price": 10.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://github.com/features/copilot/plans"
+    },
+    {
+     "tier": "Pro+",
+     "cycle": "monthly",
+     "price": 39.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://github.com/features/copilot/plans"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_github-copilot",
+   "cancel": {
+    "via": [
+     "web"
+    ],
+    "steps": "设置(Settings) › 账单与授权(Billing and licensing) › 授权(Licensing) › 管理订阅(Manage subscription) › 取消订阅(Cancel subscription)",
+    "url": "https://github.com/settings/billing",
+    "source": "https://docs.github.com/zh/copilot/how-tos/manage-your-account/viewing-and-changing-your-copilot-plan",
+    "verified": true
+   }
+  },
+  {
+   "id": "midjourney",
+   "name": "Midjourney",
+   "category": "design",
+   "brandColor": "#000000",
+   "symbol": "paintbrush",
+   "plans": [
+    {
+     "tier": "Basic",
+     "cycle": "monthly",
+     "price": 10.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.midjourney.com/docs/plans"
+    },
+    {
+     "tier": "Standard",
+     "cycle": "monthly",
+     "price": 30.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.midjourney.com/docs/plans"
+    },
+    {
+     "tier": "Pro",
+     "cycle": "monthly",
+     "price": 60.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.midjourney.com/docs/plans"
+    },
+    {
+     "tier": "Mega",
+     "cycle": "monthly",
+     "price": 120.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.midjourney.com/docs/plans"
+    },
+    {
+     "tier": "Basic",
+     "cycle": "yearly",
+     "price": 96.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.midjourney.com/docs/plans"
+    },
+    {
+     "tier": "Standard",
+     "cycle": "yearly",
+     "price": 288.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.midjourney.com/docs/plans"
+    }
+   ],
+   "aliases": [],
+   "cancel": {
+    "via": [
+     "web"
+    ],
+    "steps": "登录 midjourney.com › 管理订阅(Manage Subscription) › 取消方案(Cancel Plan)。",
+    "url": "https://docs.midjourney.com/hc/en-us/articles/25384024738573",
+    "source": "https://docs.midjourney.com/hc/en-us/articles/25384024738573",
+    "verified": true
+   }
+  },
+  {
+   "id": "grok",
+   "name": "Grok (The X Subscription)",
+   "category": "ai",
+   "brandColor": "#000000",
+   "symbol": "sparkle",
+   "plans": [
+    {
+     "tier": "Plus",
+     "cycle": "monthly",
+     "price": 8.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.grok.com/x-subscription/pricing",
+     "note": "The X Subscription bundles Grok, Grok Build and X; legacy SuperGrok/X Premium continue for existing subscribers"
+    },
+    {
+     "tier": "Premium",
+     "cycle": "monthly",
+     "price": 30.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.grok.com/x-subscription/pricing",
+     "note": "The X Subscription bundles Grok, Grok Build and X; legacy SuperGrok/X Premium continue for existing subscribers"
+    },
+    {
+     "tier": "Super",
+     "cycle": "monthly",
+     "price": 100.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.grok.com/x-subscription/pricing",
+     "note": "The X Subscription bundles Grok, Grok Build and X; legacy SuperGrok/X Premium continue for existing subscribers"
+    },
+    {
+     "tier": "Ultra",
+     "cycle": "monthly",
+     "price": 200.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.grok.com/x-subscription/pricing",
+     "note": "The X Subscription bundles Grok, Grok Build and X; legacy SuperGrok/X Premium continue for existing subscribers"
+    },
+    {
+     "tier": "Plus",
+     "cycle": "yearly",
+     "price": 80.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.grok.com/x-subscription/pricing",
+     "note": "The X Subscription bundles Grok, Grok Build and X; legacy SuperGrok/X Premium continue for existing subscribers"
+    },
+    {
+     "tier": "Premium",
+     "cycle": "yearly",
+     "price": 300.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.grok.com/x-subscription/pricing",
+     "note": "The X Subscription bundles Grok, Grok Build and X; legacy SuperGrok/X Premium continue for existing subscribers"
+    },
+    {
+     "tier": "Super",
+     "cycle": "yearly",
+     "price": 1000.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.grok.com/x-subscription/pricing",
+     "note": "The X Subscription bundles Grok, Grok Build and X; legacy SuperGrok/X Premium continue for existing subscribers"
+    },
+    {
+     "tier": "Ultra",
+     "cycle": "yearly",
+     "price": 2000.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://docs.grok.com/x-subscription/pricing",
+     "note": "The X Subscription bundles Grok, Grok Build and X; legacy SuperGrok/X Premium continue for existing subscribers"
+    },
+    {
+     "tier": "SuperGrok (legacy)",
+     "cycle": "monthly",
+     "price": 30.0,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id6670324846",
+     "note": "US App Store; legacy plan"
+    },
+    {
+     "tier": "SuperGrok Heavy (legacy)",
+     "cycle": "monthly",
+     "price": 300.0,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id6670324846",
+     "note": "US App Store; legacy plan; cycle assumed monthly"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_grok",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "SuperGrok/X 订阅：grok.com › 设置(Settings) › 账单(Billing) › 当前方案选项 › 取消；或直接打开 grok.com/dashboard。",
+    "url": "https://grok.com/dashboard",
+    "source": "https://docs.grok.com/x-subscription/cancel",
+    "verified": true
+   }
+  },
+  {
+   "id": "netflix",
+   "name": "Netflix",
+   "category": "video",
+   "brandColor": "#E50914",
+   "symbol": "play.rectangle.fill",
+   "plans": [
+    {
+     "tier": "Standard with ads",
+     "cycle": "monthly",
+     "price": 8.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://help.netflix.com/en/node/24926"
+    },
+    {
+     "tier": "Standard",
+     "cycle": "monthly",
+     "price": 19.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://help.netflix.com/en/node/24926"
+    },
+    {
+     "tier": "Premium",
+     "cycle": "monthly",
+     "price": 26.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://help.netflix.com/en/node/24926"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_netflix",
+   "cancel": {
+    "via": [
+     "web"
+    ],
+    "steps": "打开 netflix.com/cancelplan › 取消会籍(Cancel Membership) › 完成取消(Finish Cancellation)。",
+    "url": "https://www.netflix.com/cancelplan",
+    "source": "https://help.netflix.com/en/node/407",
+    "verified": true
+   }
+  },
+  {
+   "id": "spotify",
+   "name": "Spotify Premium",
+   "category": "music",
+   "brandColor": "#1DB954",
+   "symbol": "music.note",
+   "plans": [
+    {
+     "tier": "Student",
+     "cycle": "monthly",
+     "price": 6.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.spotify.com/us/premium/"
+    },
+    {
+     "tier": "Individual",
+     "cycle": "monthly",
+     "price": 12.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.spotify.com/us/premium/"
+    },
+    {
+     "tier": "Duo",
+     "cycle": "monthly",
+     "price": 18.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.spotify.com/us/premium/"
+    },
+    {
+     "tier": "Family",
+     "cycle": "monthly",
+     "price": 21.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.spotify.com/us/premium/"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_spotify",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "spotify.com 账户页 › 管理你的方案(Manage your plan) › 取消订阅(Cancel subscription)。",
+    "url": "https://www.spotify.com/account/",
+    "source": "https://support.spotify.com/ca-en/article/cancel-premium/",
+    "verified": true
+   }
+  },
+  {
+   "id": "youtube-premium",
+   "name": "YouTube Premium",
+   "category": "video",
+   "brandColor": "#FF0000",
+   "symbol": "play.rectangle.fill",
+   "plans": [
+    {
+     "tier": "Student",
+     "cycle": "monthly",
+     "price": 8.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://9to5google.com/2026/04/10/youtube-premium-us-price-hike/",
+     "note": "Third-party (Apr 2026 US price increase report); official page didn't render"
+    },
+    {
+     "tier": "Lite",
+     "cycle": "monthly",
+     "price": 8.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://9to5google.com/2026/04/10/youtube-premium-us-price-hike/",
+     "note": "Third-party (Apr 2026 US price increase report); official page didn't render"
+    },
+    {
+     "tier": "Individual",
+     "cycle": "monthly",
+     "price": 15.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://9to5google.com/2026/04/10/youtube-premium-us-price-hike/",
+     "note": "Third-party (Apr 2026 US price increase report); official page didn't render"
+    },
+    {
+     "tier": "Family",
+     "cycle": "monthly",
+     "price": 26.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://9to5google.com/2026/04/10/youtube-premium-us-price-hike/",
+     "note": "Third-party (Apr 2026 US price increase report); official page didn't render"
+    },
+    {
+     "tier": "Individual",
+     "cycle": "yearly",
+     "price": 159.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://9to5google.com/2026/04/10/youtube-premium-us-price-hike/",
+     "note": "Third-party (Apr 2026 US price increase report); official page didn't render"
+    }
+   ],
+   "aliases": [
+    "youtube",
+    "油管"
+   ],
+   "logo": "logo_youtube-premium",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "YouTube › 头像 › 付费会员(Paid memberships) › 选择会员 › 继续取消(Continue to cancel) › 选原因 › 是，取消(Yes, cancel)。",
+    "url": "https://www.youtube.com/paid_memberships",
+    "source": "https://support.google.com/youtube/answer/6308278",
+    "verified": true
+   }
+  },
+  {
+   "id": "disney-plus",
+   "name": "Disney+",
+   "category": "video",
+   "brandColor": "#113CCF",
+   "symbol": "sparkles.tv",
+   "plans": [
+    {
+     "tier": "Basic (with ads)",
+     "cycle": "monthly",
+     "price": 12.49,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.disneyplus.com/welcome/plans"
+    },
+    {
+     "tier": "Premium",
+     "cycle": "monthly",
+     "price": 21.49,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.disneyplus.com/welcome/plans"
+    },
+    {
+     "tier": "Premium",
+     "cycle": "yearly",
+     "price": 214.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.disneyplus.com/welcome/plans"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_disney-plus",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "浏览器登录 › 头像 › 账户(Account) › 订阅(Subscription) 下选 Disney+ › 取消订阅(Cancel Subscription)。",
+    "source": "https://help.disneyplus.com/en-GB/article/disneyplus-en-au-cancel",
+    "verified": true
+   }
+  },
+  {
+   "id": "amazon-prime",
+   "name": "Amazon Prime",
+   "category": "shopping",
+   "brandColor": "#00A8E1",
+   "symbol": "shippingbox.fill",
+   "plans": [
+    {
+     "tier": "Prime",
+     "cycle": "monthly",
+     "price": 14.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.aboutamazon.com/md/news/retail/prime-membership-cost-benefits"
+    },
+    {
+     "tier": "Prime",
+     "cycle": "yearly",
+     "price": 139.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.aboutamazon.com/md/news/retail/prime-membership-cost-benefits"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_amazon-prime",
+   "cancel": {
+    "via": [
+     "web"
+    ],
+    "steps": "amazon.com › 账户与列表(Accounts & Lists) › Prime 会员 › 管理(Manage) › 更新、取消等(Update, cancel and more) › 结束会员(End membership)。",
+    "source": "https://www.aboutamazon.com/news/retail/how-to-cancel-amazon-prime-membership",
+    "verified": true
+   }
+  },
+  {
+   "id": "notion",
+   "name": "Notion",
+   "category": "productivity",
+   "brandColor": "#000000",
+   "symbol": "doc.text",
+   "plans": [
+    {
+     "tier": "Plus",
+     "cycle": "monthly",
+     "price": 88.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1232780281",
+     "note": "Notion – Plus 月度计划"
+    },
+    {
+     "tier": "Business",
+     "cycle": "monthly",
+     "price": 168.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1232780281",
+     "note": "'Notion 商业版'; cycle inferred from price"
+    },
+    {
+     "tier": "Plus",
+     "cycle": "yearly",
+     "price": 798.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1232780281",
+     "note": "Notion – Plus 年度计划"
+    },
+    {
+     "tier": "Business",
+     "cycle": "yearly",
+     "price": 1698.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1232780281",
+     "note": "'Notion 商业版'; cycle inferred from price"
+    },
+    {
+     "tier": "Plus",
+     "cycle": "yearly",
+     "price": 120.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.notion.com/pricing",
+     "note": "$10/seat/mo billed annually x12 (per seat)"
+    },
+    {
+     "tier": "Business",
+     "cycle": "yearly",
+     "price": 240.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.notion.com/pricing",
+     "note": "$20/seat/mo billed annually x12 (per seat)"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_notion",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "网页/桌面端：设置(Settings) › 账单(Billing) › 更改方案(Change plan) › 选免费版(Free) › 继续(Continue) › 确认降级。",
+    "url": "https://www.notion.com/help/upgrade-or-downgrade-your-plan",
+    "source": "https://www.notion.com/help/upgrade-or-downgrade-your-plan",
+    "verified": true
+   }
+  },
+  {
+   "id": "1password",
+   "name": "1Password",
+   "category": "productivity",
+   "brandColor": "#0572EC",
+   "symbol": "key.fill",
+   "plans": [
+    {
+     "tier": "Individual",
+     "cycle": "monthly",
+     "price": 38.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1511601750",
+     "note": "按月订阅; tier inferred"
+    },
+    {
+     "tier": "Families",
+     "cycle": "monthly",
+     "price": 58.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1511601750",
+     "note": "1Password Family Monthly"
+    },
+    {
+     "tier": "Individual",
+     "cycle": "yearly",
+     "price": 328.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1511601750",
+     "note": "按年订阅; tier inferred"
+    },
+    {
+     "tier": "Families",
+     "cycle": "yearly",
+     "price": 498.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1511601750",
+     "note": "按年订阅; tier inferred from price"
+    },
+    {
+     "tier": "Individual",
+     "cycle": "yearly",
+     "price": 47.88,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://1password.com/pricing/password-manager",
+     "note": "Regular $3.99/mo billed annually; first-year promo $2.99/mo for new customers"
+    },
+    {
+     "tier": "Families",
+     "cycle": "yearly",
+     "price": 71.88,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://1password.com/pricing/password-manager",
+     "note": "Regular $5.99/mo billed annually; first-year promo $4.49/mo"
+    },
+    {
+     "tier": "Individual",
+     "cycle": "monthly",
+     "price": 4.99,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id1511601750",
+     "note": "US App Store"
+    },
+    {
+     "tier": "Families",
+     "cycle": "monthly",
+     "price": 7.99,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id1511601750",
+     "note": "US App Store"
+    },
+    {
+     "tier": "Individual",
+     "cycle": "yearly",
+     "price": 47.99,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id1511601750",
+     "note": "US App Store"
+    },
+    {
+     "tier": "Families",
+     "cycle": "yearly",
+     "price": 71.99,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id1511601750",
+     "note": "US App Store"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_1password",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "登录 1Password.com › 侧栏账单(Billing) › 下滑点取消订阅(Cancel subscription)。",
+    "url": "https://support.1password.com/manage-subscription/",
+    "source": "https://support.1password.com/manage-subscription/",
+    "verified": true
+   }
+  },
+  {
+   "id": "microsoft-365",
+   "name": "Microsoft 365",
+   "category": "productivity",
+   "brandColor": "#D83B01",
+   "symbol": "doc.richtext",
+   "plans": [
+    {
+     "tier": "Personal",
+     "cycle": "monthly",
+     "price": 39.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.microsoft.com/zh-cn/microsoft-365/buy/compare-all-microsoft-365-products",
+     "note": "China official site"
+    },
+    {
+     "tier": "Family",
+     "cycle": "monthly",
+     "price": 50.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.microsoft.com/zh-cn/microsoft-365/buy/compare-all-microsoft-365-products",
+     "note": "China official site"
+    },
+    {
+     "tier": "Personal",
+     "cycle": "yearly",
+     "price": 398.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.microsoft.com/zh-cn/microsoft-365/buy/compare-all-microsoft-365-products",
+     "note": "China official site"
+    },
+    {
+     "tier": "Family",
+     "cycle": "yearly",
+     "price": 498.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.microsoft.com/zh-cn/microsoft-365/buy/compare-all-microsoft-365-products",
+     "note": "China official site"
+    },
+    {
+     "tier": "Personal",
+     "cycle": "monthly",
+     "price": 9.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    {
+     "tier": "Family",
+     "cycle": "monthly",
+     "price": 12.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    {
+     "tier": "Premium",
+     "cycle": "monthly",
+     "price": 19.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    {
+     "tier": "Personal",
+     "cycle": "yearly",
+     "price": 99.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+     "note": "First-year promo $69.99"
+    },
+    {
+     "tier": "Family",
+     "cycle": "yearly",
+     "price": 129.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    {
+     "tier": "Premium",
+     "cycle": "yearly",
+     "price": 199.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+     "note": "First-year promo $139.99"
+    }
+   ],
+   "aliases": [
+    "office",
+    "微软"
+   ],
+   "logo": "logo_microsoft-365",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "登录 account.microsoft.com/services/microsoft365 › 管理(Manage) › 取消订阅(Cancel subscription) › 按提示确认。",
+    "url": "https://account.microsoft.com/services/microsoft365",
+    "source": "https://support.microsoft.com/office/46e2634c-c64b-4c65-94b9-2cc9c960e91b",
+    "verified": true
+   }
+  },
+  {
+   "id": "adobe-cc",
+   "name": "Adobe Creative Cloud",
+   "category": "design",
+   "brandColor": "#FA0F00",
+   "symbol": "paintpalette.fill",
+   "plans": [
+    {
+     "tier": "Lightroom (1TB)",
+     "cycle": "monthly",
+     "price": 11.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.adobe.com/products/photoshop-lightroom/plans.html",
+     "note": "Annual commitment, billed monthly"
+    },
+    {
+     "tier": "Photography (1TB)",
+     "cycle": "monthly",
+     "price": 19.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.adobe.com/products/photoshop-lightroom/plans.html",
+     "note": "Annual commitment, billed monthly"
+    },
+    {
+     "tier": "Creative Cloud Standard",
+     "cycle": "monthly",
+     "price": 54.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.adobe.com/creativecloud/plans.html",
+     "note": "Annual commitment, billed monthly"
+    },
+    {
+     "tier": "Creative Cloud Pro",
+     "cycle": "monthly",
+     "price": 69.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.adobe.com/creativecloud/photography/compare-plans.html",
+     "note": "Annual commitment, billed monthly; intro $34.99/mo for first 3 months"
+    },
+    {
+     "tier": "Lightroom (1TB)",
+     "cycle": "yearly",
+     "price": 119.88,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.adobe.com/products/photoshop-lightroom/plans.html",
+     "note": "Annual plan per FAQ"
+    }
+   ],
+   "aliases": [
+    "adobe",
+    "ps",
+    "photoshop"
+   ],
+   "logo": "logo_adobe-cc",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "打开 account.adobe.com/plans › 管理方案(Manage plan) › 取消方案(Cancel your plan) › 按提示确认。",
+    "url": "https://account.adobe.com/plans",
+    "source": "https://helpx.adobe.com/creative-cloud/help/cancel-membership.html",
+    "verified": true
+   }
+  },
+  {
+   "id": "dropbox",
+   "name": "Dropbox",
+   "category": "cloud",
+   "brandColor": "#0061FF",
+   "symbol": "shippingbox",
+   "plans": [
+    {
+     "tier": "Plus",
+     "cycle": "monthly",
+     "price": 83.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id327630330",
+     "note": "Dropbox Plus - 包月"
+    },
+    {
+     "tier": "Plus",
+     "cycle": "yearly",
+     "price": 818.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id327630330",
+     "note": "Dropbox Plus - 包年"
+    },
+    {
+     "tier": "Plus",
+     "cycle": "monthly",
+     "price": 11.99,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id327630330",
+     "note": "US App Store; dropbox.com/plans shows $9.99/mo but billing cycle unlabeled"
+    },
+    {
+     "tier": "Plus",
+     "cycle": "yearly",
+     "price": 119.99,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id327630330",
+     "note": "US App Store"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_dropbox",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "登录 dropbox.com › 头像菜单 › 管理账户(Manage account) › 页面底部取消方案(Cancel plan) › 选原因 › 继续取消(Continue canceling)。",
+    "url": "https://help.dropbox.com/billing/cancel-subscription",
+    "source": "https://help.dropbox.com/billing/cancel-subscription",
+    "verified": true
+   }
+  },
+  {
+   "id": "google-one",
+   "name": "Google One",
+   "category": "cloud",
+   "brandColor": "#4285F4",
+   "symbol": "icloud.fill",
+   "plans": [
+    {
+     "tier": "100 GB",
+     "cycle": "monthly",
+     "price": 1.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://one.google.com/about/plans"
+    },
+    {
+     "tier": "AI Plus (2 TB)",
+     "cycle": "monthly",
+     "price": 9.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://one.google.com/about/plans",
+     "note": "2 TB tier is now 'Google AI Plus (2 TB)'"
+    },
+    {
+     "tier": "AI Pro (5 TB)",
+     "cycle": "monthly",
+     "price": 19.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://one.google.com/about/plans"
+    },
+    {
+     "tier": "100 GB",
+     "cycle": "yearly",
+     "price": 19.99,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id1451784328",
+     "note": "US App Store"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_google-one",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "打开 one.google.com › 设置(Settings) › 取消会员资格(Cancel membership) › 确认。",
+    "url": "https://one.google.com/settings",
+    "source": "https://support.google.com/googleone/answer/9056360",
+    "verified": true
+   }
+  },
+  {
+   "id": "canva",
+   "name": "Canva",
+   "category": "design",
+   "brandColor": "#00C4CC",
+   "symbol": "paintbrush.pointed",
+   "plans": [
+    {
+     "tier": "Pro",
+     "cycle": "monthly",
+     "price": 30.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id897446215",
+     "note": "China edition 'Canva可画高级版 / Canva Pro - 按月'"
+    },
+    {
+     "tier": "Pro",
+     "cycle": "yearly",
+     "price": 298.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id897446215",
+     "note": "'Canva Pro - 按年付费'"
+    },
+    {
+     "tier": "Pro",
+     "cycle": "monthly",
+     "price": 18.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://gravity.fast/blog/canva-pricing-explained/",
+     "note": "Third-party (Nov 2026); canva.com blocked fetch. US App Store also lists $18.00 monthly"
+    },
+    {
+     "tier": "Pro",
+     "cycle": "yearly",
+     "price": 144.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://gravity.fast/blog/canva-pricing-explained/",
+     "note": "Third-party (Nov 2026); US App Store lists $143.99 yearly"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_canva",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "网页端：设置(Settings) › 账单和方案(Billing & plans) › 在方案上点取消方案(Cancel plan) › 确认。",
+    "url": "https://www.canva.com/help/cancel-canva-plan/",
+    "source": "https://www.canva.com/help/cancel-canva-plan/",
+    "verified": true
+   }
+  },
+  {
+   "id": "telegram-premium",
+   "name": "Telegram Premium",
+   "category": "social",
+   "brandColor": "#26A5E4",
+   "symbol": "paperplane.fill",
+   "plans": [
+    {
+     "tier": "Premium",
+     "cycle": "monthly",
+     "price": 4.99,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id686449807",
+     "note": "US App Store; price varies by region/channel"
+    },
+    {
+     "tier": "Premium",
+     "cycle": "yearly",
+     "price": 35.99,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id686449807",
+     "note": "US App Store"
+    }
+   ],
+   "aliases": [
+    "telegram",
+    "电报"
+   ],
+   "logo": "logo_telegram-premium",
+   "cancel": {
+    "via": [
+     "appstore"
+    ],
+    "steps": "Telegram › 设置(Settings) › Telegram Premium › 底部 App Store 链接，或 设置 › Apple 账户 › 订阅 › Telegram › 取消。",
+    "source": "https://www.guidingtech.com/how-to-cancel-telegram-premium-subscription-on-desktop-and-mobile/",
+    "verified": true
+   }
+  },
+  {
+   "id": "x-premium",
+   "name": "X Premium",
+   "category": "social",
+   "brandColor": "#000000",
+   "symbol": "xmark",
+   "plans": [
+    {
+     "tier": "Basic",
+     "cycle": "monthly",
+     "price": 4.0,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id333903271",
+     "note": "US App Store; legacy X Premium (new subscribers: The X Subscription, see Grok)"
+    },
+    {
+     "tier": "Premium",
+     "cycle": "monthly",
+     "price": 11.0,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id333903271",
+     "note": "US App Store; legacy X Premium (new subscribers: The X Subscription, see Grok)"
+    },
+    {
+     "tier": "Premium+",
+     "cycle": "monthly",
+     "price": 50.0,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id333903271",
+     "note": "US App Store; legacy X Premium (new subscribers: The X Subscription, see Grok)"
+    },
+    {
+     "tier": "Basic",
+     "cycle": "yearly",
+     "price": 42.0,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id333903271",
+     "note": "US App Store; legacy X Premium (new subscribers: The X Subscription, see Grok)"
+    },
+    {
+     "tier": "Premium",
+     "cycle": "yearly",
+     "price": 114.99,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id333903271",
+     "note": "US App Store; legacy X Premium (new subscribers: The X Subscription, see Grok)"
+    },
+    {
+     "tier": "Premium+",
+     "cycle": "yearly",
+     "price": 490.0,
+     "currency": "USD",
+     "channel": "appstore",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/us/app/id333903271",
+     "note": "US App Store; legacy X Premium (new subscribers: The X Subscription, see Grok)"
+    }
+   ],
+   "aliases": [
+    "twitter",
+    "推特"
+   ],
+   "logo": "logo_x-premium",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "网页端：x.com › 更多(More) › Premium › 管理订阅(Manage subscription) › 取消订阅。",
+    "url": "https://help.x.com/en/using-x/x-premium-faq",
+    "source": "https://help.x.com/en/using-x/x-premium-faq",
+    "verified": false
+   }
+  },
+  {
+   "id": "discord-nitro",
+   "name": "Discord Nitro",
+   "category": "social",
+   "brandColor": "#5865F2",
+   "symbol": "gamecontroller.fill",
+   "plans": [
+    {
+     "tier": "Nitro Basic",
+     "cycle": "monthly",
+     "price": 2.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://discord.com/nitro"
+    },
+    {
+     "tier": "Nitro",
+     "cycle": "monthly",
+     "price": 9.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://discord.com/nitro"
+    }
+   ],
+   "aliases": [
+    "discord"
+   ],
+   "logo": "logo_discord-nitro",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "桌面/网页端：用户设置(User Settings) › 订阅(Subscriptions) › Nitro 横幅上的取消(Cancel) › 按提示确认。",
+    "source": "https://support.discord.com/hc/articles/19580873036695",
+    "verified": true
+   }
+  },
+  {
+   "id": "setapp",
+   "name": "Setapp",
+   "category": "productivity",
+   "brandColor": "#E6455F",
+   "symbol": "square.grid.2x2.fill",
+   "plans": [
+    {
+     "tier": "Mac",
+     "cycle": "monthly",
+     "price": 14.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://setapp.com/pricing",
+     "note": "+tax"
+    },
+    {
+     "tier": "Mac + iOS",
+     "cycle": "monthly",
+     "price": 18.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://setapp.com/pricing",
+     "note": "+tax"
+    },
+    {
+     "tier": "Power User",
+     "cycle": "monthly",
+     "price": 22.99,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://setapp.com/pricing",
+     "note": "+tax"
+    }
+   ],
+   "aliases": [],
+   "cancel": {
+    "via": [
+     "web"
+    ],
+    "steps": "登录 my.setapp.com › 订阅(Subscription) › 管理订阅(Manage subscription) › 底部取消订阅(Cancel subscription) › 完成问卷确认。",
+    "url": "https://my.setapp.com/subscription",
+    "source": "https://support.setapp.com/hc/en-us/articles/214288385-Cancel-subscription",
+    "verified": true
+   }
+  },
+  {
+   "id": "raycast",
+   "name": "Raycast",
+   "category": "productivity",
+   "brandColor": "#FF6363",
+   "symbol": "command",
+   "plans": [
+    {
+     "tier": "Pro",
+     "cycle": "monthly",
+     "price": 10.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.raycast.com/pricing"
+    },
+    {
+     "tier": "Plus",
+     "cycle": "monthly",
+     "price": 20.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.raycast.com/pricing"
+    },
+    {
+     "tier": "Max",
+     "cycle": "monthly",
+     "price": 50.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.raycast.com/pricing"
+    },
+    {
+     "tier": "Pro",
+     "cycle": "yearly",
+     "price": 96.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.raycast.com/pricing"
+    },
+    {
+     "tier": "Plus",
+     "cycle": "yearly",
+     "price": 192.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.raycast.com/pricing"
+    },
+    {
+     "tier": "Max",
+     "cycle": "yearly",
+     "price": 480.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.raycast.com/pricing"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_raycast",
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "Raycast 右上角头像 › 设置(Settings) › 订阅(Subscription) › 管理订阅(Manage Subscription) › 取消。",
+    "url": "https://www.raycast.com/settings/account",
+    "source": "https://manual.raycast.com/billing",
+    "verified": true
+   }
+  },
+  {
+   "id": "figma",
+   "name": "Figma",
+   "category": "design",
+   "brandColor": "#F24E1E",
+   "symbol": "pencil.and.outline",
+   "plans": [
+    {
+     "tier": "Professional (Full seat)",
+     "cycle": "yearly",
+     "price": 192.0,
+     "currency": "USD",
+     "channel": "official",
+     "region": "US",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.figma.com/pricing/",
+     "note": "$16/mo billed annually x12; per seat"
+    }
+   ],
+   "aliases": [],
+   "logo": "logo_figma",
+   "cancel": {
+    "via": [
+     "web"
+    ],
+    "steps": "文件浏览器侧栏选团队 › 管理(Admin) › 设置(Settings) › 方案(Plan) 中点取消方案(Cancel plan) › 选原因确认。",
+    "source": "https://help.figma.com/hc/en-us/articles/360046216313",
+    "verified": true
+   }
+  },
+  {
+   "id": "flomo",
+   "name": "flomo 浮墨笔记",
+   "category": "productivity",
+   "brandColor": "#30CF79",
+   "symbol": "note.text",
+   "appStoreSearch": "flomo浮墨笔记",
+   "plans": [
+    {
+     "tier": "PRO",
+     "cycle": "yearly",
+     "price": 99.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://help.flomoapp.com/membership/pro.html",
+     "note": "官网与App Store均为99元/年"
+    },
+    {
+     "tier": "MAX",
+     "cycle": "yearly",
+     "price": 299.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://help.flomoapp.com/membership/pro.html",
+     "note": "官网与App Store均为299元/年；教育优惠249元/年"
+    },
+    {
+     "tier": "PRO",
+     "cycle": "monthly",
+     "price": 15.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1552314395",
+     "note": "App Store「Pro 月度会员」"
+    },
+    {
+     "tier": "MAX",
+     "cycle": "monthly",
+     "price": 39.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1552314395",
+     "note": "App Store「Max 月度会员」"
+    }
+   ],
+   "logo": "logo_flomo",
+   "aliases": [
+    "fumo",
+    "浮墨",
+    "笔记"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "web"
+    ],
+    "steps": "App Store 购买：设置 › Apple 账户 › 订阅；官网购买：登录 flomoapp.com 在账户设置中管理会员。",
+    "source": "https://apps.apple.com/cn/app/id1665341561",
+    "verified": false
+   }
+  },
+  {
+   "id": "dedao-brain",
+   "name": "得到大脑",
+   "category": "ai",
+   "brandColor": "#FF6B00",
+   "symbol": "brain.head.profile",
+   "appStoreSearch": "得到大脑",
+   "plans": [
+    {
+     "tier": "会员",
+     "cycle": "autoMonthly",
+     "price": 35.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6711334436",
+     "note": "即原Get笔记，独立App（得到出品）"
+    },
+    {
+     "tier": "会员",
+     "cycle": "yearly",
+     "price": 379.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6711334436",
+     "note": "连续包年"
+    }
+   ],
+   "logo": "logo_dedao-brain",
+   "aliases": [
+    "getbiji",
+    "get笔记",
+    "大脑",
+    "得到"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://finance.sina.cn/2024-01-12/detail-inacfnvn1609478.d.html",
+    "verified": false
+   }
+  },
+  {
+   "id": "jianying",
+   "name": "剪映",
+   "category": "video",
+   "brandColor": "#000000",
+   "symbol": "scissors",
+   "appStoreSearch": "剪映",
+   "plans": [
+    {
+     "tier": "SVIP",
+     "cycle": "monthly",
+     "price": 79.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://ithome.com/1/020/262.htm",
+     "note": "单月；数据来自IT之家2026年10月报道的官方定价"
+    },
+    {
+     "tier": "SVIP",
+     "cycle": "yearly",
+     "price": 599.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://ithome.com/1/020/262.htm",
+     "note": "连续包年；IT之家2026年10月报道，常有首年促销"
+    },
+    {
+     "tier": "SVIP",
+     "cycle": "yearly",
+     "price": 758.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://ithome.com/1/020/262.htm",
+     "note": "年卡（非自动续费）；IT之家2026年10月报道"
+    },
+    {
+     "tier": "VIP",
+     "cycle": "autoMonthly",
+     "price": 25.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1458072671"
+    },
+    {
+     "tier": "剪映+醒图联合会员",
+     "cycle": "autoMonthly",
+     "price": 32.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1458072671"
+    }
+   ],
+   "logo": "logo_jianying",
+   "aliases": [
+    "capcut",
+    "jianying",
+    "剪映",
+    "剪辑"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app"
+    ],
+    "steps": "剪映 › 我的 › 点会员标识 › 续费管理 › 关闭；用抖音支付开通的，在抖音 › 钱包 › 设置 › 自动扣款管理中关闭。",
+    "source": "https://www.douyin.com/shipin/7488893867836622848",
+    "verified": true
+   }
+  },
+  {
+   "id": "meitu",
+   "name": "美图秀秀",
+   "category": "design",
+   "brandColor": "#FF3C78",
+   "symbol": "camera.filters",
+   "appStoreSearch": "美图秀秀",
+   "plans": [
+    {
+     "tier": "VIP",
+     "cycle": "autoMonthly",
+     "price": 15.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id416048305",
+     "note": "粉钻VIP"
+    },
+    {
+     "tier": "SVIP",
+     "cycle": "autoMonthly",
+     "price": 30.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id416048305",
+     "note": "粉钻SVIP"
+    },
+    {
+     "tier": "VIP",
+     "cycle": "yearly",
+     "price": 128.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id416048305",
+     "note": "粉钻VIP连续包年"
+    }
+   ],
+   "logo": "logo_meitu",
+   "aliases": [
+    "meitu",
+    "修图",
+    "美图"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://tousu.sina.com.cn/complaint/view/17365726277",
+    "verified": false
+   }
+  },
+  {
+   "id": "xingtu",
+   "name": "醒图",
+   "category": "design",
+   "brandColor": "#1F1F1F",
+   "symbol": "wand.and.stars",
+   "appStoreSearch": "醒图",
+   "plans": [
+    {
+     "tier": "SVIP",
+     "cycle": "yearly",
+     "price": 220.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.ithome.com/0/962/031.htm",
+     "note": "官方定价；IT之家2026年6月报道，连续包年常有首年促销"
+    },
+    {
+     "tier": "VIP",
+     "cycle": "autoMonthly",
+     "price": 15.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1500526240"
+    },
+    {
+     "tier": "SVIP",
+     "cycle": "autoMonthly",
+     "price": 28.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1500526240"
+    }
+   ],
+   "logo": "logo_xingtu",
+   "aliases": [
+    "xingtu",
+    "修图",
+    "醒图"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://finance.sina.cn/2024-01-12/detail-inacfnvn1609478.d.html",
+    "verified": false
+   }
+  },
+  {
+   "id": "jimeng",
+   "name": "即梦 AI",
+   "category": "ai",
+   "brandColor": "#4F6BFF",
+   "symbol": "sparkles",
+   "appStoreSearch": "即梦AI",
+   "plans": [
+    {
+     "tier": "高级会员",
+     "cycle": "yearly",
+     "price": 5199.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://www.ithome.com/0/962/031.htm",
+     "note": "年卡官方定价；IT之家2026年6月报道，2026年价格多次调整"
+    },
+    {
+     "tier": "基础会员",
+     "cycle": "autoMonthly",
+     "price": 69.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6503676563",
+     "note": "App Store首月优惠同为69元"
+    }
+   ],
+   "aliases": [
+    "ai绘画",
+    "jimeng",
+    "即梦"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app",
+     "web"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://apps.apple.com/cn/app/id6503676563",
+    "verified": false
+   }
+  },
+  {
+   "id": "kling",
+   "name": "可灵 AI",
+   "category": "ai",
+   "brandColor": "#111111",
+   "symbol": "film.stack",
+   "appStoreSearch": "可灵AI",
+   "plans": [
+    {
+     "tier": "黄金会员",
+     "cycle": "autoMonthly",
+     "price": 66.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6670396916"
+    },
+    {
+     "tier": "铂金会员",
+     "cycle": "autoMonthly",
+     "price": 268.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6670396916"
+    },
+    {
+     "tier": "黄金会员",
+     "cycle": "monthly",
+     "price": 66.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id6670396916",
+     "note": "单月1个月"
+    }
+   ],
+   "logo": "logo_kling",
+   "aliases": [
+    "keling",
+    "kling",
+    "可灵"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app",
+     "web"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://pollo.ai/zh/hub/kling-ai-cancel-subscription",
+    "verified": false
+   }
+  },
+  {
+   "id": "dida",
+   "name": "滴答清单",
+   "category": "productivity",
+   "brandColor": "#4772FA",
+   "symbol": "checklist",
+   "appStoreSearch": "滴答清单",
+   "plans": [
+    {
+     "tier": "高级会员",
+     "cycle": "yearly",
+     "price": 139.0,
+     "currency": "CNY",
+     "channel": "official",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://dida365.com/about/upgrade",
+     "note": "官网价格（非App Store）"
+    },
+    {
+     "tier": "高级会员",
+     "cycle": "monthly",
+     "price": 16.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id626144601",
+     "note": "App Store价格"
+    },
+    {
+     "tier": "高级会员",
+     "cycle": "yearly",
+     "price": 168.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id626144601",
+     "note": "App Store价格；官网购买为139元/年"
+    }
+   ],
+   "logo": "logo_dida",
+   "aliases": [
+    "dida",
+    "ticktick",
+    "滴答"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "web"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://dida365.com/features",
+    "verified": false
+   }
+  },
+  {
+   "id": "mubu",
+   "name": "幕布",
+   "category": "productivity",
+   "brandColor": "#3C6EF0",
+   "symbol": "list.bullet.indent",
+   "appStoreSearch": "幕布",
+   "plans": [
+    {
+     "tier": "高级版",
+     "cycle": "monthly",
+     "price": 12.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1214302139"
+    },
+    {
+     "tier": "高级版",
+     "cycle": "yearly",
+     "price": 108.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1214302139",
+     "note": "另有3年208元"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "yearly",
+     "price": 299.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1214302139"
+    }
+   ],
+   "logo": "logo_mubu",
+   "aliases": [
+    "mubu",
+    "幕布"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "web"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://finance.sina.cn/2024-01-12/detail-inacfnvn1609478.d.html",
+    "verified": false
+   }
+  },
+  {
+   "id": "shimo",
+   "name": "石墨文档",
+   "category": "productivity",
+   "brandColor": "#2B3245",
+   "symbol": "doc.text",
+   "appStoreSearch": "石墨文档",
+   "plans": [
+    {
+     "tier": "个人高级版",
+     "cycle": "autoMonthly",
+     "price": 9.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1013727678"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "autoMonthly",
+     "price": 24.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1013727678"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "monthly",
+     "price": 30.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1013727678",
+     "note": "单买1个月"
+    },
+    {
+     "tier": "个人高级版",
+     "cycle": "quarterly",
+     "price": 24.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1013727678",
+     "note": "连续包季"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "quarterly",
+     "price": 68.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1013727678",
+     "note": "连续包季；单买3个月78元"
+    },
+    {
+     "tier": "个人高级版",
+     "cycle": "yearly",
+     "price": 88.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1013727678",
+     "note": "连续包年"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "yearly",
+     "price": 188.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1013727678",
+     "note": "连续包年；单买12个月198元"
+    }
+   ],
+   "logo": "logo_shimo",
+   "aliases": [
+    "shimo",
+    "石墨"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "web"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://finance.sina.cn/2024-01-12/detail-inacfnvn1609478.d.html",
+    "verified": false
+   }
+  },
+  {
+   "id": "tencent-meeting",
+   "name": "腾讯会议",
+   "category": "productivity",
+   "brandColor": "#006EFF",
+   "symbol": "video.fill",
+   "appStoreSearch": "腾讯会议",
+   "plans": [
+    {
+     "tier": "专业版",
+     "cycle": "autoMonthly",
+     "price": 88.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1484048379"
+    },
+    {
+     "tier": "专业版",
+     "cycle": "monthly",
+     "price": 98.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1484048379",
+     "note": "单月1个月"
+    }
+   ],
+   "logo": "logo_tencent-meeting",
+   "aliases": [
+    "tencent",
+    "会议",
+    "腾讯会议"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "wechat",
+     "app"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://cloud.tencent.com/document/faq/1095",
+    "verified": false
+   }
+  },
+  {
+   "id": "youdao-note",
+   "name": "有道云笔记",
+   "category": "productivity",
+   "brandColor": "#2F7CF6",
+   "symbol": "book.closed",
+   "appStoreSearch": "有道云笔记",
+   "plans": [
+    {
+     "tier": "高级会员",
+     "cycle": "autoMonthly",
+     "price": 18.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id450748070"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "autoMonthly",
+     "price": 28.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id450748070"
+    },
+    {
+     "tier": "高级会员",
+     "cycle": "quarterly",
+     "price": 48.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id450748070",
+     "note": "连续包季"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "quarterly",
+     "price": 68.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id450748070"
+    },
+    {
+     "tier": "高级会员",
+     "cycle": "yearly",
+     "price": 198.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id450748070",
+     "note": "App Store「年会员」，档位以App为准"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "yearly",
+     "price": 238.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id450748070"
+    }
+   ],
+   "logo": "logo_youdao-note",
+   "aliases": [
+    "youdao",
+    "云笔记",
+    "有道"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://appshunter.io/ios/app/id450748070/how-to-cancel-subscription",
+    "verified": false
+   }
+  },
+  {
+   "id": "youdao-dict",
+   "name": "网易有道词典",
+   "category": "education",
+   "brandColor": "#E93D34",
+   "symbol": "character.book.closed",
+   "appStoreSearch": "网易有道词典",
+   "plans": [
+    {
+     "tier": "VIP",
+     "cycle": "autoMonthly",
+     "price": 25.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id353115739"
+    },
+    {
+     "tier": "VIP",
+     "cycle": "monthly",
+     "price": 35.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id353115739",
+     "note": "单月1个月"
+    }
+   ],
+   "logo": "logo_youdao-dict",
+   "aliases": [
+    "youdao",
+    "有道",
+    "词典"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://finance.sina.cn/2024-01-12/detail-inacfnvn1609478.d.html",
+    "verified": false
+   }
+  },
+  {
+   "id": "xunlei_vip",
+   "name": "迅雷会员",
+   "category": "cloud",
+   "brandColor": "#1A75FF",
+   "symbol": "bolt.fill",
+   "appStoreSearch": "迅雷",
+   "plans": [
+    {
+     "tier": "白金会员",
+     "cycle": "autoMonthly",
+     "price": 15.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1503466530"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "autoMonthly",
+     "price": 30.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1503466530",
+     "note": "首月常有15元优惠，次月起30元"
+    },
+    {
+     "tier": "白金会员",
+     "cycle": "monthly",
+     "price": 18.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1503466530",
+     "note": "单月不续费"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "monthly",
+     "price": 40.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1503466530",
+     "note": "单月不续费"
+    },
+    {
+     "tier": "白金会员",
+     "cycle": "quarterly",
+     "price": 43.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1503466530",
+     "note": "连续包季"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "quarterly",
+     "price": 88.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1503466530",
+     "note": "连续包季"
+    },
+    {
+     "tier": "白金会员",
+     "cycle": "yearly",
+     "price": 168.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1503466530",
+     "note": "连续包年"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "yearly",
+     "price": 328.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id1503466530",
+     "note": "连续包年"
+    }
+   ],
+   "logo": "logo_xunlei_vip",
+   "aliases": [
+    "xunlei",
+    "迅雷"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app",
+     "web"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://tousu.sina.com.cn/complaint/view/17360088598",
+    "verified": false
+   }
+  },
+  {
+   "id": "kuwo_vip",
+   "name": "酷我音乐 VIP",
+   "category": "music",
+   "brandColor": "#FFC300",
+   "symbol": "music.note",
+   "appStoreSearch": "酷我音乐",
+   "plans": [
+    {
+     "tier": "豪华VIP",
+     "cycle": "autoMonthly",
+     "price": 15.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id588673713"
+    },
+    {
+     "tier": "超级会员",
+     "cycle": "autoMonthly",
+     "price": 30.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id588673713"
+    },
+    {
+     "tier": "豪华VIP",
+     "cycle": "monthly",
+     "price": 18.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id588673713",
+     "note": "单月不续费"
+    },
+    {
+     "tier": "豪华VIP",
+     "cycle": "quarterly",
+     "price": 45.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id588673713",
+     "note": "自动续订与3个月卡同价"
+    },
+    {
+     "tier": "豪华VIP",
+     "cycle": "yearly",
+     "price": 158.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id588673713",
+     "note": "连续包年；12个月卡（不续费）168元"
+    }
+   ],
+   "logo": "logo_kuwo_vip",
+   "aliases": [
+    "kuwo",
+    "酷我"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://tousu.sina.com.cn/complaint/view/17368173514/",
+    "verified": false
+   }
+  },
+  {
+   "id": "fanshu_vip",
+   "name": "帆书 VIP",
+   "category": "reading",
+   "brandColor": "#FEDA00",
+   "symbol": null,
+   "appStoreSearch": "帆书",
+   "plans": [
+    {
+     "tier": "樊登讲书 VIP",
+     "cycle": "autoMonthly",
+     "price": 38.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id963152777"
+    },
+    {
+     "tier": "非凡精读 VIP",
+     "cycle": "autoMonthly",
+     "price": 38.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id963152777"
+    },
+    {
+     "tier": "樊登讲书 VIP",
+     "cycle": "quarterly",
+     "price": 109.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id963152777",
+     "note": "连续包季"
+    },
+    {
+     "tier": "樊登讲书 VIP",
+     "cycle": "yearly",
+     "price": 388.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id963152777",
+     "note": "一年期VIP（年卡），iOS价"
+    },
+    {
+     "tier": "非凡精读 VIP",
+     "cycle": "yearly",
+     "price": 388.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id963152777",
+     "note": "一年期VIP（年卡），iOS价"
+    }
+   ],
+   "aliases": [
+    "fandeng",
+    "帆书",
+    "樊登",
+    "读书"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://finance.sina.cn/2024-01-12/detail-inacfnvn1609478.d.html",
+    "verified": false
+   }
+  },
+  {
+   "id": "baicizhan_pro",
+   "name": "百词斩 PRO",
+   "category": "education",
+   "brandColor": "#FFCC00",
+   "symbol": "character.book.closed.fill",
+   "appStoreSearch": "百词斩",
+   "plans": [
+    {
+     "tier": "PRO 会员",
+     "cycle": "autoMonthly",
+     "price": 18.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id557545298"
+    }
+   ],
+   "logo": "logo_baicizhan_pro",
+   "aliases": [
+    "baicizhan",
+    "百词斩",
+    "背单词"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://finance.sina.cn/2024-01-12/detail-inacfnvn1609478.d.html",
+    "verified": false
+   }
+  },
+  {
+   "id": "shanbay_vip",
+   "name": "扇贝单词会员",
+   "category": "education",
+   "brandColor": "#28BEA0",
+   "symbol": "textformat.abc",
+   "appStoreSearch": "扇贝单词",
+   "plans": [
+    {
+     "tier": "单词会员",
+     "cycle": "autoMonthly",
+     "price": 18.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id698013609"
+    },
+    {
+     "tier": "扇贝大会员",
+     "cycle": "autoMonthly",
+     "price": 38.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id698013609",
+     "note": "首月可能有28元优惠"
+    },
+    {
+     "tier": "单词会员",
+     "cycle": "monthly",
+     "price": 28.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id698013609",
+     "note": "月卡，不续费"
+    },
+    {
+     "tier": "单词会员",
+     "cycle": "yearly",
+     "price": 98.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id698013609",
+     "note": "年卡"
+    },
+    {
+     "tier": "扇贝大会员",
+     "cycle": "yearly",
+     "price": 248.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id698013609"
+    }
+   ],
+   "logo": "logo_shanbay_vip",
+   "aliases": [
+    "shanbay",
+    "扇贝",
+    "背单词"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://web.shanbay.com/bay-translate/membership",
+    "verified": false
+   }
+  },
+  {
+   "id": "duolingo_super_cn",
+   "name": "多邻国 Super",
+   "category": "education",
+   "brandColor": "#58CC02",
+   "symbol": "bird.fill",
+   "appStoreSearch": "多邻国",
+   "plans": [
+    {
+     "tier": "Super 个人版",
+     "cycle": "yearly",
+     "price": 588.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id570060128",
+     "note": "连续包年；App Store 另有738元档，疑为其他档位，未收录"
+    }
+   ],
+   "logo": "logo_duolingo_super_cn",
+   "aliases": [
+    "duolingo",
+    "多邻国",
+    "学英语"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "web"
+    ],
+    "steps": "苹果内购：设置 › Apple 账户 › 订阅；网页购买：duolingo.com › 设置(Settings) › 订阅 › 取消方案(Cancel plan)。",
+    "url": "https://www.duolingo.com/settings/super",
+    "source": "https://subger.com/en/cancel/duolingo-plus",
+    "verified": true
+   }
+  },
+  {
+   "id": "moji_vip",
+   "name": "墨迹天气会员",
+   "category": "life",
+   "brandColor": "#2D9CF0",
+   "symbol": "cloud.sun.fill",
+   "appStoreSearch": "墨迹天气",
+   "plans": [
+    {
+     "tier": "会员",
+     "cycle": "autoMonthly",
+     "price": 15.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id434209233"
+    },
+    {
+     "tier": "会员",
+     "cycle": "monthly",
+     "price": 18.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id434209233",
+     "note": "1个月，不续费"
+    },
+    {
+     "tier": "会员",
+     "cycle": "quarterly",
+     "price": 40.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id434209233",
+     "note": "连续包季"
+    },
+    {
+     "tier": "会员",
+     "cycle": "yearly",
+     "price": 88.0,
+     "currency": "CNY",
+     "channel": "appstore",
+     "region": "CN",
+     "verifiedAt": "2026-12-08",
+     "source": "https://apps.apple.com/cn/app/id434209233",
+     "note": "连续包年；首年常有58元优惠"
+    }
+   ],
+   "logo": "logo_moji_vip",
+   "aliases": [
+    "moji",
+    "墨迹",
+    "天气"
+   ],
+   "cancel": {
+    "via": [
+     "appstore",
+     "alipay",
+     "wechat",
+     "app"
+    ],
+    "steps": "在 App 内会员中心查找「自动续费」管理并关闭；若在支付宝/微信签约扣款，需在支付端解约。",
+    "source": "https://finance.sina.cn/2024-01-12/detail-inacfnvn1609478.d.html",
+    "verified": false
+   }
+  }
+ ]
+}
